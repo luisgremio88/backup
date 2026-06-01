@@ -1,0 +1,23 @@
+{
+  "InterchangeManager": [
+    "can_reimport",
+    "can_translate_source_data",
+    "create_source_data",
+    "get_asset_import_data",
+    "get_translator_for_source_data",
+    "import_asset",
+    "import_scene",
+    "is_object_being_imported",
+    "reimport_asset",
+    "scripted_import_asset_async",
+    "scripted_import_scene_async",
+    "scripted_reimport_asset_async"
+  ],
+  "InterchangeEditorScriptLibrary": [
+    "reset_scene_import_asset"
+  ],
+  "AssetImportTask": [
+    "imported_object_paths",
+    "is_async_import_complete"
+  ]
+}

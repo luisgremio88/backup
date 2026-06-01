@@ -1,0 +1,27 @@
+[
+  {
+    "name": "jiershou_base",
+    "class": "Texture2D",
+    "package": "/Game/DW3/Digimon/Rookies/Guilmon/jiershou_base"
+  },
+  {
+    "name": "g140_b_Skeleton",
+    "class": "Skeleton",
+    "package": "/Game/DW3/Digimon/Rookies/Guilmon/g140_b_Skeleton"
+  },
+  {
+    "name": "body_0_b",
+    "class": "MaterialInstanceConstant",
+    "package": "/Game/DW3/Digimon/Rookies/Guilmon/body_0_b"
+  },
+  {
+    "name": "g140_b",
+    "class": "SkeletalMesh",
+    "package": "/Game/DW3/Digimon/Rookies/Guilmon/g140_b",
+    "size_uu": {
+      "x": 138.06391143798828,
+      "y": 111.32806205749512,
+      "z": 106.89894559979439
+    }
+  }
+]

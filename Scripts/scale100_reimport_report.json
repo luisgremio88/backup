@@ -1,0 +1,331 @@
+[
+  {
+    "label": "Kotemon",
+    "status": "imported",
+    "source": "C:\\Projects\\DW3Remake\\Content\\DW3\\Digimon\\Rookies\\Mobile - Digimon New Century - Rookie Digimon - Kotemon\\Kotemon\\g139_m.fbx",
+    "dest": "/Game/DW3/Digimon/Rookies/Kotemon",
+    "assets": [
+      {
+        "name": "body_0_b",
+        "package": "/Game/DW3/Digimon/Rookies/Kotemon/body_0_b",
+        "class": "MaterialInstanceConstant"
+      },
+      {
+        "name": "body_0_b_LOD2",
+        "package": "/Game/DW3/Digimon/Rookies/Kotemon/body_0_b_LOD2",
+        "class": "MaterialInstanceConstant"
+      },
+      {
+        "name": "g139_m",
+        "package": "/Game/DW3/Digimon/Rookies/Kotemon/g139_m",
+        "class": "SkeletalMesh",
+        "size_uu": {
+          "x": 1.4898279309272766,
+          "y": 1.4234728515148163,
+          "z": 1.9373161792755127
+        }
+      },
+      {
+        "name": "g139_m_Skeleton",
+        "package": "/Game/DW3/Digimon/Rookies/Kotemon/g139_m_Skeleton",
+        "class": "Skeleton"
+      },
+      {
+        "name": "longshoushou_base",
+        "package": "/Game/DW3/Digimon/Rookies/Kotemon/longshoushou_base",
+        "class": "Texture2D"
+      },
+      {
+        "name": "longshoushou_sss",
+        "package": "/Game/DW3/Digimon/Rookies/Kotemon/longshoushou_sss",
+        "class": "Texture2D"
+      }
+    ]
+  },
+  {
+    "label": "Monmon",
+    "status": "imported",
+    "source": "C:\\Projects\\DW3Remake\\Content\\DW3\\Digimon\\Rookies\\Mobile - Digital Beast (Bootleg) - Rookie Digimon - Monmon\\Monmon\\1780006101_skin.prefab.fbx",
+    "dest": "/Game/DW3/Digimon/Rookies/Monmon",
+    "assets": [
+      {
+        "name": "1780006101",
+        "package": "/Game/DW3/Digimon/Rookies/Monmon/1780006101",
+        "class": "MaterialInstanceConstant"
+      },
+      {
+        "name": "17800061011",
+        "package": "/Game/DW3/Digimon/Rookies/Monmon/17800061011",
+        "class": "Texture2D"
+      },
+      {
+        "name": "1780006101_skin_prefab",
+        "package": "/Game/DW3/Digimon/Rookies/Monmon/1780006101_skin_prefab",
+        "class": "SkeletalMesh",
+        "size_uu": {
+          "x": 2.2006909251213074,
+          "y": 2.2781474590301514,
+          "z": 2.5671640373766422
+        }
+      },
+      {
+        "name": "1780006101_skin_prefab_Skeleton",
+        "package": "/Game/DW3/Digimon/Rookies/Monmon/1780006101_skin_prefab_Skeleton",
+        "class": "Skeleton"
+      }
+    ]
+  },
+  {
+    "label": "Patamon",
+    "status": "imported",
+    "source": "C:\\Projects\\DW3Remake\\Content\\DW3\\Digimon\\Rookies\\Mobile - Digimon Links - Rookie Digimon - Patamon _ Tsukaimon\\Patamon Tsukaimon\\chr096 With Animations.fbx",
+    "dest": "/Game/DW3/Digimon/Rookies/Patamon",
+    "assets": [
+      {
+        "name": "chr096_With_Animations",
+        "package": "/Game/DW3/Digimon/Rookies/Patamon/chr096_With_Animations",
+        "class": "SkeletalMesh",
+        "size_uu": {
+          "x": 88.51534271240234,
+          "y": 61.31698417663574,
+          "z": 103.13889228925109
+        }
+      },
+      {
+        "name": "chr096_With_Animations_Skeleton",
+        "package": "/Game/DW3/Digimon/Rookies/Patamon/chr096_With_Animations_Skeleton",
+        "class": "Skeleton"
+      },
+      {
+        "name": "chr096a01",
+        "package": "/Game/DW3/Digimon/Rookies/Patamon/chr096a01",
+        "class": "Texture2D"
+      },
+      {
+        "name": "chr096a011",
+        "package": "/Game/DW3/Digimon/Rookies/Patamon/chr096a011",
+        "class": "MaterialInstanceConstant"
+      }
+    ]
+  },
+  {
+    "label": "Agumon",
+    "status": "imported",
+    "source": "C:\\Projects\\DW3Remake\\Content\\DW3\\Digimon\\Rookies\\Mobile - Digimon Links - Rookie Digimon - Agumon _ BlackAgumon\\Agumon BlackAgumon\\chr050 With Animations.fbx",
+    "dest": "/Game/DW3/Digimon/Rookies/Agumon",
+    "assets": [
+      {
+        "name": "chr050_With_Animations",
+        "package": "/Game/DW3/Digimon/Rookies/Agumon/chr050_With_Animations",
+        "class": "SkeletalMesh",
+        "size_uu": {
+          "x": 109.90299987792969,
+          "y": 52.48451042175293,
+          "z": 81.921321362257
+        }
+      },
+      {
+        "name": "chr050_With_Animations_Skeleton",
+        "package": "/Game/DW3/Digimon/Rookies/Agumon/chr050_With_Animations_Skeleton",
+        "class": "Skeleton"
+      },
+      {
+        "name": "chr050a01",
+        "package": "/Game/DW3/Digimon/Rookies/Agumon/chr050a01",
+        "class": "Texture2D"
+      },
+      {
+        "name": "chr050a011",
+        "package": "/Game/DW3/Digimon/Rookies/Agumon/chr050a011",
+        "class": "MaterialInstanceConstant"
+      }
+    ]
+  },
+  {
+    "label": "Guilmon",
+    "status": "imported",
+    "source": "C:\\Projects\\DW3Remake\\Content\\DW3\\Digimon\\Rookies\\Mobile - Digimon New Century - Rookie Digimon - Guilmon\\Guilmon\\g140_b.fbx",
+    "dest": "/Game/DW3/Digimon/Rookies/Guilmon",
+    "assets": [
+      {
+        "name": "body_0_b",
+        "package": "/Game/DW3/Digimon/Rookies/Guilmon/body_0_b",
+        "class": "MaterialInstanceConstant"
+      },
+      {
+        "name": "g140_b",
+        "package": "/Game/DW3/Digimon/Rookies/Guilmon/g140_b",
+        "class": "SkeletalMesh",
+        "size_uu": {
+          "x": 1.4639232158660889,
+          "y": 2.031522035598755,
+          "z": 1.6776711998973042
+        }
+      },
+      {
+        "name": "g140_b_Skeleton",
+        "package": "/Game/DW3/Digimon/Rookies/Guilmon/g140_b_Skeleton",
+        "class": "Skeleton"
+      },
+      {
+        "name": "jiershou_base",
+        "package": "/Game/DW3/Digimon/Rookies/Guilmon/jiershou_base",
+        "class": "Texture2D"
+      },
+      {
+        "name": "jiershou_sss",
+        "package": "/Game/DW3/Digimon/Rookies/Guilmon/jiershou_sss",
+        "class": "Texture2D"
+      }
+    ]
+  },
+  {
+    "label": "Renamon",
+    "status": "imported",
+    "source": "C:\\Projects\\DW3Remake\\Content\\DW3\\Digimon\\Rookies\\Mobile - Digimon Links - Rookie Digimon - Renamon\\Renamon\\chr391 with animations.fbx",
+    "dest": "/Game/DW3/Digimon/Rookies/Renamon",
+    "assets": [
+      {
+        "name": "chr391_with_animations",
+        "package": "/Game/DW3/Digimon/Rookies/Renamon/chr391_with_animations",
+        "class": "SkeletalMesh",
+        "size_uu": {
+          "x": 131.43370056152344,
+          "y": 107.29797458648682,
+          "z": 129.69554890692234
+        }
+      },
+      {
+        "name": "chr391_with_animations_Skeleton",
+        "package": "/Game/DW3/Digimon/Rookies/Renamon/chr391_with_animations_Skeleton",
+        "class": "Skeleton"
+      },
+      {
+        "name": "chr391a01",
+        "package": "/Game/DW3/Digimon/Rookies/Renamon/chr391a01",
+        "class": "Texture2D"
+      },
+      {
+        "name": "chr391a011",
+        "package": "/Game/DW3/Digimon/Rookies/Renamon/chr391a011",
+        "class": "MaterialInstanceConstant"
+      }
+    ]
+  },
+  {
+    "label": "Mameo",
+    "status": "imported",
+    "source": "C:\\Projects\\DW3Remake\\Content\\DW3\\Characters\\PlayStation Vita - Digimon World_ Next Order - Characters - Mameo\\Mameo\\z008 with animations.fbx",
+    "dest": "/Game/DW3/Characters/Mameo",
+    "assets": [
+      {
+        "name": "egg14",
+        "package": "/Game/DW3/Characters/Mameo/egg14",
+        "class": "Texture2D"
+      },
+      {
+        "name": "egg141",
+        "package": "/Game/DW3/Characters/Mameo/egg141",
+        "class": "MaterialInstanceConstant"
+      },
+      {
+        "name": "face_eyes",
+        "package": "/Game/DW3/Characters/Mameo/face_eyes",
+        "class": "MaterialInstanceConstant"
+      },
+      {
+        "name": "face_mouth",
+        "package": "/Game/DW3/Characters/Mameo/face_mouth",
+        "class": "MaterialInstanceConstant"
+      },
+      {
+        "name": "z008_body",
+        "package": "/Game/DW3/Characters/Mameo/z008_body",
+        "class": "MaterialInstanceConstant"
+      },
+      {
+        "name": "z008_c00",
+        "package": "/Game/DW3/Characters/Mameo/z008_c00",
+        "class": "Texture2D"
+      },
+      {
+        "name": "z008_f00",
+        "package": "/Game/DW3/Characters/Mameo/z008_f00",
+        "class": "Texture2D"
+      },
+      {
+        "name": "z008_with_animations",
+        "package": "/Game/DW3/Characters/Mameo/z008_with_animations",
+        "class": "SkeletalMesh",
+        "size_uu": {
+          "x": 192.20458984375,
+          "y": 37.81154727935791,
+          "z": 203.22529792785645
+        }
+      },
+      {
+        "name": "z008_with_animations_Skeleton",
+        "package": "/Game/DW3/Characters/Mameo/z008_with_animations_Skeleton",
+        "class": "Skeleton"
+      }
+    ]
+  },
+  {
+    "label": "Satoru",
+    "status": "imported",
+    "source": "C:\\Projects\\DW3Remake\\Content\\DW3\\Characters\\Mobile - Digimon New Century - Characters - Satoru Sakamoto\\Satoru Sakamoto\\a4001_m more anims.fbx",
+    "dest": "/Game/DW3/Characters/Satoru",
+    "assets": [
+      {
+        "name": "a4001_m_more_anims",
+        "package": "/Game/DW3/Characters/Satoru/a4001_m_more_anims",
+        "class": "SkeletalMesh",
+        "size_uu": {
+          "x": 0.6028481721878052,
+          "y": 0.555307924747467,
+          "z": 1.7616628896212205
+        }
+      },
+      {
+        "name": "a4001_m_more_anims_Skeleton",
+        "package": "/Game/DW3/Characters/Satoru/a4001_m_more_anims_Skeleton",
+        "class": "Skeleton"
+      },
+      {
+        "name": "banbenwu_body_m",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_body_m",
+        "class": "MaterialInstanceConstant"
+      },
+      {
+        "name": "banbenwu_body_m_LOD2",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_body_m_LOD2",
+        "class": "MaterialInstanceConstant"
+      },
+      {
+        "name": "banbenwu_eye_dm",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_eye_dm",
+        "class": "MaterialInstanceConstant"
+      },
+      {
+        "name": "banbenwu_face_m",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_face_m",
+        "class": "MaterialInstanceConstant"
+      },
+      {
+        "name": "banbenwu_face_m_LOD2",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_face_m_LOD2",
+        "class": "MaterialInstanceConstant"
+      },
+      {
+        "name": "banbenwu_hair_m",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_hair_m",
+        "class": "MaterialInstanceConstant"
+      },
+      {
+        "name": "banbenwu_hair_m_LOD2",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_hair_m_LOD2",
+        "class": "MaterialInstanceConstant"
+      }
+    ]
+  }
+]

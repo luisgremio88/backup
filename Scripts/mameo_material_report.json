@@ -1,0 +1,64 @@
+{
+  "mat": {
+    "class": "MaterialInstanceConstant",
+    "path": "/Game/DW3/Characters/Mameo/z008_body.z008_body"
+  },
+  "tex": {
+    "class": "Texture2D",
+    "path": "/Game/DW3/Characters/Mameo/z008_c00.z008_c00"
+  },
+  "parent": "/InterchangeAssets/Materials/FBXLegacyPhongSurfaceMaterial.FBXLegacyPhongSurfaceMaterial",
+  "texture_parameter_names": [
+    "NormalMap",
+    "DiffuseColorMap",
+    "AmbientColorMap",
+    "SpecularColorMap",
+    "ShininessMap",
+    "EmissiveColorMap",
+    "OpacityMaskMap",
+    "OpacityMap",
+    "AmbientOcclusionMap"
+  ],
+  "texture_parameter_values": [
+    {
+      "name": "NormalMap",
+      "value": "/Engine/EngineMaterials/DefaultNormal.DefaultNormal"
+    },
+    {
+      "name": "DiffuseColorMap",
+      "value": "/Game/DW3/Characters/Mameo/z008_c00.z008_c00"
+    },
+    {
+      "name": "AmbientColorMap",
+      "value": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+    },
+    {
+      "name": "SpecularColorMap",
+      "value": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+    },
+    {
+      "name": "ShininessMap",
+      "value": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+    },
+    {
+      "name": "EmissiveColorMap",
+      "value": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+    },
+    {
+      "name": "OpacityMaskMap",
+      "value": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+    },
+    {
+      "name": "OpacityMap",
+      "value": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+    },
+    {
+      "name": "AmbientOcclusionMap",
+      "value": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+    }
+  ],
+  "raw_texture_params_count": 1,
+  "raw_texture_params": [
+    "<Struct 'TextureParameterValue' (0x000002BFF17C5A00) {parameter_info: {name: \"DiffuseColorMap\", association: GlobalParameter, index: -1}, parameter_value: \"/Script/Engine.Texture2D'/Game/DW3/Characters/Mameo/z008_c00.z008_c00'\"}>"
+  ]
+}

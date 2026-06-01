@@ -1,0 +1,5 @@
+{
+  "material": "/Game/DW3/Materials/M_CelShading.M_CelShading",
+  "texture": "/Game/DW3/Digimon/Rookies/Kotemon/longshoushou_base.longshoushou_base",
+  "logic": "Lerp(TextureRGB * 0.5, TextureRGB, Saturate(Dot(CameraVectorWS, VertexNormalWS))) -> BaseColor; Roughness=0.8; Metallic=0"
+}

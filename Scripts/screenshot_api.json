@@ -1,0 +1,30 @@
+{
+  "finish_loading_before_screenshot": {
+    "doc": "X.finish_loading_before_screenshot() -> None\r\nFinish Loading Before Screenshot",
+    "signature": "signature_error: no signature found for builtin <built-in method finish_loading_before_screenshot of type object at 0x0000029A85FAC0C8>"
+  },
+  "get_default_screenshot_options_for_gameplay": {
+    "doc": "X.get_default_screenshot_options_for_gameplay(tolerance=ComparisonTolerance.LOW, delay=0.200000) -> AutomationScreenshotOptions\r\nGet Default Screenshot Options for Gameplay\r\n\r\nArgs:\r\n    tolerance (ComparisonTolerance): \r\n    delay (float): \r\n\r\nReturns:\r\n    AutomationScreenshotOptions:",
+    "signature": "signature_error: no signature found for builtin <built-in method get_default_screenshot_options_for_gameplay of type object at 0x0000029A85FAC0C8>"
+  },
+  "get_default_screenshot_options_for_rendering": {
+    "doc": "X.get_default_screenshot_options_for_rendering(tolerance=ComparisonTolerance.LOW, delay=0.200000) -> AutomationScreenshotOptions\r\nGet Default Screenshot Options for Rendering\r\n\r\nArgs:\r\n    tolerance (ComparisonTolerance): \r\n    delay (float): \r\n\r\nReturns:\r\n    AutomationScreenshotOptions:",
+    "signature": "signature_error: no signature found for builtin <built-in method get_default_screenshot_options_for_rendering of type object at 0x0000029A85FAC0C8>"
+  },
+  "take_automation_screenshot": {
+    "doc": "X.take_automation_screenshot(world_context_object, latent_info, name=\"\", notes, options) -> None\r\nTakes a screenshot of the game's viewport.  Does not capture any UI.\r\n\r\nArgs:\r\n    world_context_object (Object): \r\n    latent_info (LatentActionInfo): \r\n    name (str): \r\n    notes (str): \r\n    options (AutomationScreenshotOptions):",
+    "signature": "signature_error: no signature found for builtin <built-in method take_automation_screenshot of type object at 0x0000029A85FAC0C8>"
+  },
+  "take_automation_screenshot_at_camera": {
+    "doc": "X.take_automation_screenshot_at_camera(world_context_object, latent_info, camera, name_override=\"\", notes, options) -> None\r\nTakes a screenshot of the game's viewport, from a particular camera actors POV.  Does not capture any UI.\r\n\r\nArgs:\r\n    world_context_object (Object): \r\n    latent_info (LatentActionInfo): \r\n    camera (CameraActor): \r\n    name_override (str): \r\n    notes (str): \r\n    options (AutomationScreenshotOptions):",
+    "signature": "signature_error: no signature found for builtin <built-in method take_automation_screenshot_at_camera of type object at 0x0000029A85FAC0C8>"
+  },
+  "take_automation_screenshot_of_ui": {
+    "doc": "X.take_automation_screenshot_of_ui(world_context_object, latent_info, name, options) -> None\r\nTake Automation Screenshot Of UI\r\n\r\nArgs:\r\n    world_context_object (Object): \r\n    latent_info (LatentActionInfo): \r\n    name (str): \r\n    options (AutomationScreenshotOptions):",
+    "signature": "signature_error: no signature found for builtin <built-in method take_automation_screenshot_of_ui of type object at 0x0000029A85FAC0C8>"
+  },
+  "take_high_res_screenshot": {
+    "doc": "X.take_high_res_screenshot(res_x, res_y, filename, camera=None, mask_enabled=False, capture_hdr=False, comparison_tolerance=ComparisonTolerance.LOW, comparison_notes=\"\", delay=0.000000, force_game_view=True) -> AutomationEditorTask\r\ntake high res screenshot in editor.\r\n\r\nArgs:\r\n    res_x (int32): \r\n    res_y (int32): \r\n    filename (str): \r\n    camera (CameraActor): \r\n    mask_enabled (bool): \r\n    capture_hdr (bool): \r\n    comparison_tolerance (ComparisonTolerance): \r\n    comparison_notes (str): \r\n    delay (float): \r\n    force_game_view (bool): \r\n\r\nReturns:\r\n    AutomationEditorTask:",
+    "signature": "signature_error: no signature found for builtin <built-in method take_high_res_screenshot of type object at 0x0000029A85FAC0C8>"
+  }
+}

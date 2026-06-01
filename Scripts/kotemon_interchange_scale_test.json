@@ -1,0 +1,162 @@
+[
+  {
+    "name": "g139_m_PhysicsAsset",
+    "class": "PhysicsAsset",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_m_PhysicsAsset"
+  },
+  {
+    "name": "longshoushou_base",
+    "class": "Texture2D",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/longshoushou_base"
+  },
+  {
+    "name": "longshoushou_sss",
+    "class": "Texture2D",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/longshoushou_sss"
+  },
+  {
+    "name": "g139_m_Skeleton",
+    "class": "Skeleton",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_m_Skeleton"
+  },
+  {
+    "name": "body_0_b",
+    "class": "MaterialInstanceConstant",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/body_0_b"
+  },
+  {
+    "name": "body_0_b_LOD2",
+    "class": "MaterialInstanceConstant",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/body_0_b_LOD2"
+  },
+  {
+    "name": "g139_m",
+    "class": "SkeletalMesh",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_m",
+    "size_uu": {
+      "x": 1.4898279309272766,
+      "y": 1.4234728515148163,
+      "z": 1.9373161792755127
+    }
+  },
+  {
+    "name": "g139_mevolution2",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mevolution2"
+  },
+  {
+    "name": "g139_min",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_min"
+  },
+  {
+    "name": "g139_mmove2",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mmove2"
+  },
+  {
+    "name": "g139_mhaixiu_H",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mhaixiu_H"
+  },
+  {
+    "name": "g139_mhappy_1",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mhappy_1"
+  },
+  {
+    "name": "g139_mhaixiu_Z",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mhaixiu_Z"
+  },
+  {
+    "name": "g139_midle_1",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_midle_1"
+  },
+  {
+    "name": "g139_mskill2_move_back",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mskill2_move_back"
+  },
+  {
+    "name": "g139_mattack_move_to",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mattack_move_to"
+  },
+  {
+    "name": "g139_mattack_move",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mattack_move"
+  },
+  {
+    "name": "g139_mwin",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mwin"
+  },
+  {
+    "name": "g139_mevolution2_1",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mevolution2_1"
+  },
+  {
+    "name": "g139_mwin2",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mwin2"
+  },
+  {
+    "name": "g139_mstand",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mstand"
+  },
+  {
+    "name": "g139_mhurt",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mhurt"
+  },
+  {
+    "name": "g139_mattack_move_back",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mattack_move_back"
+  },
+  {
+    "name": "g139_mskill2_move_to",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mskill2_move_to"
+  },
+  {
+    "name": "g139_midle",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_midle"
+  },
+  {
+    "name": "g139_mhaixiu_Q",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mhaixiu_Q"
+  },
+  {
+    "name": "g139_mhappy",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mhappy"
+  },
+  {
+    "name": "g139_mjump_to",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mjump_to"
+  },
+  {
+    "name": "g139_mtraining",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mtraining"
+  },
+  {
+    "name": "g139_mjump_back",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mjump_back"
+  },
+  {
+    "name": "g139_mtongyong",
+    "class": "AnimSequence",
+    "package": "/Game/DW3/_ScaleTest/Kotemon/g139_mtongyong"
+  }
+]

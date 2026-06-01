@@ -1,0 +1,18 @@
+{
+  "ui": [],
+  "skeletal_mesh_import_data_class": "FbxSkeletalMeshImportData",
+  "skeletal_mesh_import_data": [
+    {
+      "name": "convert_scene",
+      "value": "True"
+    },
+    {
+      "name": "convert_scene_unit",
+      "value": "False"
+    },
+    {
+      "name": "import_uniform_scale",
+      "value": "1.0"
+    }
+  ]
+}

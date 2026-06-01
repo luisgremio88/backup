@@ -1,0 +1,44 @@
+{
+  "methods": [
+    "default_mesh_deformer",
+    "get_bounds",
+    "get_default_mesh_deformer",
+    "get_imported_bounds",
+    "get_min_lod_for_quality_levels",
+    "get_target_mesh_deformers",
+    "has_vertex_colors",
+    "lod_settings",
+    "mesh_clothing_assets",
+    "negative_bounds_extension",
+    "positive_bounds_extension",
+    "regenerate_lod",
+    "set_min_lod_for_quality_levels",
+    "target_mesh_deformers"
+  ],
+  "props": [
+    {
+      "name": "default_mesh_deformer",
+      "value": "None"
+    },
+    {
+      "name": "lod_settings",
+      "value": "None"
+    },
+    {
+      "name": "mesh_clothing_assets",
+      "value": "[]"
+    },
+    {
+      "name": "negative_bounds_extension",
+      "value": "<Struct 'Vector' (0x000001A931DDDDF0) {x: 0.000000, y: 0.000000, z: 0.000000}>"
+    },
+    {
+      "name": "positive_bounds_extension",
+      "value": "<Struct 'Vector' (0x000001A931DDDDD8) {x: 0.000000, y: 0.000000, z: 0.000000}>"
+    },
+    {
+      "name": "target_mesh_deformers",
+      "value": "None"
+    }
+  ]
+}

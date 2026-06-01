@@ -1,0 +1,23 @@
+{
+  "level": "/Game/DW3/Maps/DW3_CharacterTest",
+  "actors": {
+    "SkyAtmosphere_Test": {
+      "class": "SkyAtmosphere"
+    },
+    "VolumetricCloud_Test": {
+      "class": "VolumetricCloud"
+    },
+    "DirectionalLight_Test": {
+      "rotation": [
+        -45.000000000000014,
+        0.0,
+        30.00000000000001
+      ],
+      "intensity": 10.0
+    },
+    "SkyLight_Test": {
+      "intensity": 1.0,
+      "source_type": "<SkyLightSourceType.SLS_CAPTURED_SCENE: 0>"
+    }
+  }
+}

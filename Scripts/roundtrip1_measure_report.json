@@ -1,0 +1,328 @@
+[
+  {
+    "label": "Kotemon",
+    "status": "imported",
+    "dest": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Kotemon",
+    "assets": [
+      {
+        "name": "longshoushou_base",
+        "class": "Texture2D",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Kotemon/longshoushou_base"
+      },
+      {
+        "name": "g139_m_Skeleton",
+        "class": "Skeleton",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Kotemon/g139_m_Skeleton"
+      },
+      {
+        "name": "body_0_b",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Kotemon/body_0_b"
+      },
+      {
+        "name": "body_0_b_LOD2",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Kotemon/body_0_b_LOD2"
+      },
+      {
+        "name": "g139_m",
+        "class": "SkeletalMesh",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Kotemon/g139_m",
+        "size_uu": {
+          "x": 1.824858844280243,
+          "y": 1.1897114515304565,
+          "z": 1.8261564373970032
+        }
+      }
+    ]
+  },
+  {
+    "label": "Monmon",
+    "status": "imported",
+    "dest": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Monmon",
+    "assets": [
+      {
+        "name": "1780006101",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Monmon/1780006101"
+      },
+      {
+        "name": "1780006101_skin_prefab_Skeleton",
+        "class": "Skeleton",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Monmon/1780006101_skin_prefab_Skeleton"
+      },
+      {
+        "name": "1780006101_skin_prefab",
+        "class": "SkeletalMesh",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Monmon/1780006101_skin_prefab",
+        "size_uu": {
+          "x": 3.6196343898773193,
+          "y": 2.3852498531341553,
+          "z": 2.665590528398752
+        }
+      }
+    ]
+  },
+  {
+    "label": "Patamon",
+    "status": "imported",
+    "dest": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Patamon",
+    "assets": [
+      {
+        "name": "chr096a01",
+        "class": "Texture2D",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Patamon/chr096a01"
+      },
+      {
+        "name": "chr096_With_Animations_Skeleton",
+        "class": "Skeleton",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Patamon/chr096_With_Animations_Skeleton"
+      },
+      {
+        "name": "chr096a011",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Patamon/chr096a011"
+      },
+      {
+        "name": "chr096_With_Animations",
+        "class": "SkeletalMesh",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Patamon/chr096_With_Animations",
+        "size_uu": {
+          "x": 2.2482898235321045,
+          "y": 1.5574514269828796,
+          "z": 2.6197276437596884
+        }
+      }
+    ]
+  },
+  {
+    "label": "Agumon",
+    "status": "imported",
+    "dest": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Agumon",
+    "assets": [
+      {
+        "name": "chr050a01",
+        "class": "Texture2D",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Agumon/chr050a01"
+      },
+      {
+        "name": "chr050_With_Animations_Skeleton",
+        "class": "Skeleton",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Agumon/chr050_With_Animations_Skeleton"
+      },
+      {
+        "name": "chr050a011",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Agumon/chr050a011"
+      },
+      {
+        "name": "chr050_With_Animations",
+        "class": "SkeletalMesh",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Agumon/chr050_With_Animations",
+        "size_uu": {
+          "x": 2.791536331176758,
+          "y": 1.333106517791748,
+          "z": 2.0808015475049615
+        }
+      }
+    ]
+  },
+  {
+    "label": "Guilmon",
+    "status": "imported",
+    "dest": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Guilmon",
+    "assets": [
+      {
+        "name": "jiershou_base",
+        "class": "Texture2D",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Guilmon/jiershou_base"
+      },
+      {
+        "name": "g140_b_Skeleton",
+        "class": "Skeleton",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Guilmon/g140_b_Skeleton"
+      },
+      {
+        "name": "body_0_b_001",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Guilmon/body_0_b_001"
+      },
+      {
+        "name": "g140_b",
+        "class": "SkeletalMesh",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Guilmon/g140_b",
+        "size_uu": {
+          "x": 2.71890926361084,
+          "y": 12.744293212890625,
+          "z": 10.497810244560242
+        }
+      }
+    ]
+  },
+  {
+    "label": "Renamon",
+    "status": "imported",
+    "dest": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Renamon",
+    "assets": [
+      {
+        "name": "chr391a01",
+        "class": "Texture2D",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Renamon/chr391a01"
+      },
+      {
+        "name": "chr391_with_animations_Skeleton",
+        "class": "Skeleton",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Renamon/chr391_with_animations_Skeleton"
+      },
+      {
+        "name": "chr391a011",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Renamon/chr391a011"
+      },
+      {
+        "name": "chr391_with_animations",
+        "class": "SkeletalMesh",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Renamon/chr391_with_animations",
+        "size_uu": {
+          "x": 3.3384158611297607,
+          "y": 2.725368559360504,
+          "z": 3.2942670173943043
+        }
+      }
+    ]
+  },
+  {
+    "label": "Mameo",
+    "status": "imported",
+    "dest": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Mameo",
+    "assets": [
+      {
+        "name": "egg14",
+        "class": "Texture2D",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Mameo/egg14"
+      },
+      {
+        "name": "z008_c00",
+        "class": "Texture2D",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Mameo/z008_c00"
+      },
+      {
+        "name": "z008_f00",
+        "class": "Texture2D",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Mameo/z008_f00"
+      },
+      {
+        "name": "z008_with_animations_Skeleton",
+        "class": "Skeleton",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Mameo/z008_with_animations_Skeleton"
+      },
+      {
+        "name": "egg141",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Mameo/egg141"
+      },
+      {
+        "name": "face_eyes",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Mameo/face_eyes"
+      },
+      {
+        "name": "face_mouth",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Mameo/face_mouth"
+      },
+      {
+        "name": "z008_body",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Mameo/z008_body"
+      },
+      {
+        "name": "z008_with_animations",
+        "class": "SkeletalMesh",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Mameo/z008_with_animations",
+        "size_uu": {
+          "x": 1.9220458269119263,
+          "y": 0.37811557948589325,
+          "z": 2.032252788543701
+        }
+      }
+    ]
+  },
+  {
+    "label": "Satoru",
+    "status": "imported",
+    "dest": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Satoru",
+    "assets": [
+      {
+        "name": "banbenwu_body_base",
+        "class": "Texture2D",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Satoru/banbenwu_body_base"
+      },
+      {
+        "name": "banbenwu_eye",
+        "class": "Texture2D",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Satoru/banbenwu_eye"
+      },
+      {
+        "name": "banbenwu_face_base",
+        "class": "Texture2D",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Satoru/banbenwu_face_base"
+      },
+      {
+        "name": "banbenwu_hair_base",
+        "class": "Texture2D",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Satoru/banbenwu_hair_base"
+      },
+      {
+        "name": "a4001_m_more_anims_Skeleton",
+        "class": "Skeleton",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Satoru/a4001_m_more_anims_Skeleton"
+      },
+      {
+        "name": "banbenwu_body_m",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Satoru/banbenwu_body_m"
+      },
+      {
+        "name": "banbenwu_body_m_LOD2",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Satoru/banbenwu_body_m_LOD2"
+      },
+      {
+        "name": "banbenwu_eye_dm",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Satoru/banbenwu_eye_dm"
+      },
+      {
+        "name": "banbenwu_face_m",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Satoru/banbenwu_face_m"
+      },
+      {
+        "name": "banbenwu_face_m_LOD2",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Satoru/banbenwu_face_m_LOD2"
+      },
+      {
+        "name": "banbenwu_hair_m",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Satoru/banbenwu_hair_m"
+      },
+      {
+        "name": "banbenwu_hair_m_LOD2",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Satoru/banbenwu_hair_m_LOD2"
+      },
+      {
+        "name": "a4001_m_more_anims",
+        "class": "SkeletalMesh",
+        "package": "/Game/DW3/_ScaleTest/BatchRoundtrip1/Satoru/a4001_m_more_anims",
+        "size_uu": {
+          "x": 1.5069618821144104,
+          "y": 0.40015141665935516,
+          "z": 1.7656312021426857
+        }
+      }
+    ]
+  }
+]

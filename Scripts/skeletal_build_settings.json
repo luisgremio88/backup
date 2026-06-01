@@ -1,0 +1,58 @@
+[
+  {
+    "name": "bone_influence_limit",
+    "value": "0"
+  },
+  {
+    "name": "compute_weighted_normals",
+    "value": "True"
+  },
+  {
+    "name": "morph_threshold_position",
+    "value": "0.014999999664723873"
+  },
+  {
+    "name": "recompute_normals",
+    "value": "True"
+  },
+  {
+    "name": "recompute_tangents",
+    "value": "True"
+  },
+  {
+    "name": "remove_degenerates",
+    "value": "True"
+  },
+  {
+    "name": "threshold_position",
+    "value": "1.9999999494757503e-05"
+  },
+  {
+    "name": "threshold_tangent_normal",
+    "value": "1.9999999494757503e-05"
+  },
+  {
+    "name": "threshold_uv",
+    "value": "0.0009765625"
+  },
+  {
+    "name": "use_backwards_compatible_f16_trunc_u_vs",
+    "value": "False"
+  },
+  {
+    "name": "use_full_precision_u_vs",
+    "value": "False"
+  },
+  {
+    "name": "use_high_precision_skin_weights",
+    "value": "False"
+  },
+  {
+    "name": "use_high_precision_tangent_basis",
+    "value": "False"
+  },
+  {
+    "name": "use_mikk_t_space",
+    "value": "True"
+  }
+]

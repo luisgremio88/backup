@@ -1,0 +1,328 @@
+[
+  {
+    "label": "Kotemon",
+    "status": "imported",
+    "dest": "/Game/DW3/Digimon/Rookies/Kotemon",
+    "assets": [
+      {
+        "name": "longshoushou_base",
+        "class": "Texture2D",
+        "package": "/Game/DW3/Digimon/Rookies/Kotemon/longshoushou_base"
+      },
+      {
+        "name": "g139_m_Skeleton",
+        "class": "Skeleton",
+        "package": "/Game/DW3/Digimon/Rookies/Kotemon/g139_m_Skeleton"
+      },
+      {
+        "name": "body_0_b",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Digimon/Rookies/Kotemon/body_0_b"
+      },
+      {
+        "name": "body_0_b_LOD2",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Digimon/Rookies/Kotemon/body_0_b_LOD2"
+      },
+      {
+        "name": "g139_m",
+        "class": "SkeletalMesh",
+        "package": "/Game/DW3/Digimon/Rookies/Kotemon/g139_m",
+        "size_uu": {
+          "x": 164.86692810058594,
+          "y": 107.48452186584473,
+          "z": 164.98415756225586
+        }
+      }
+    ]
+  },
+  {
+    "label": "Monmon",
+    "status": "imported",
+    "dest": "/Game/DW3/Digimon/Rookies/Monmon",
+    "assets": [
+      {
+        "name": "1780006101",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Digimon/Rookies/Monmon/1780006101"
+      },
+      {
+        "name": "1780006101_skin_prefab_Skeleton",
+        "class": "Skeleton",
+        "package": "/Game/DW3/Digimon/Rookies/Monmon/1780006101_skin_prefab_Skeleton"
+      },
+      {
+        "name": "1780006101_skin_prefab",
+        "class": "SkeletalMesh",
+        "package": "/Game/DW3/Digimon/Rookies/Monmon/1780006101_skin_prefab",
+        "size_uu": {
+          "x": 203.76735305786133,
+          "y": 134.27765655517578,
+          "z": 150.0594503879547
+        }
+      }
+    ]
+  },
+  {
+    "label": "Patamon",
+    "status": "imported",
+    "dest": "/Game/DW3/Digimon/Rookies/Patamon",
+    "assets": [
+      {
+        "name": "chr096a01",
+        "class": "Texture2D",
+        "package": "/Game/DW3/Digimon/Rookies/Patamon/chr096a01"
+      },
+      {
+        "name": "chr096_With_Animations_Skeleton",
+        "class": "Skeleton",
+        "package": "/Game/DW3/Digimon/Rookies/Patamon/chr096_With_Animations_Skeleton"
+      },
+      {
+        "name": "chr096a011",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Digimon/Rookies/Patamon/chr096a011"
+      },
+      {
+        "name": "chr096_With_Animations",
+        "class": "SkeletalMesh",
+        "package": "/Game/DW3/Digimon/Rookies/Patamon/chr096_With_Animations",
+        "size_uu": {
+          "x": 88.38678741455078,
+          "y": 61.227922439575195,
+          "z": 102.98909630160779
+        }
+      }
+    ]
+  },
+  {
+    "label": "Agumon",
+    "status": "imported",
+    "dest": "/Game/DW3/Digimon/Rookies/Agumon",
+    "assets": [
+      {
+        "name": "chr050a01",
+        "class": "Texture2D",
+        "package": "/Game/DW3/Digimon/Rookies/Agumon/chr050a01"
+      },
+      {
+        "name": "chr050_With_Animations_Skeleton",
+        "class": "Skeleton",
+        "package": "/Game/DW3/Digimon/Rookies/Agumon/chr050_With_Animations_Skeleton"
+      },
+      {
+        "name": "chr050a011",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Digimon/Rookies/Agumon/chr050a011"
+      },
+      {
+        "name": "chr050_With_Animations",
+        "class": "SkeletalMesh",
+        "package": "/Game/DW3/Digimon/Rookies/Agumon/chr050_With_Animations",
+        "size_uu": {
+          "x": 161.0694580078125,
+          "y": 76.9192008972168,
+          "z": 120.06061589717865
+        }
+      }
+    ]
+  },
+  {
+    "label": "Guilmon",
+    "status": "imported",
+    "dest": "/Game/DW3/Digimon/Rookies/Guilmon",
+    "assets": [
+      {
+        "name": "jiershou_base",
+        "class": "Texture2D",
+        "package": "/Game/DW3/Digimon/Rookies/Guilmon/jiershou_base"
+      },
+      {
+        "name": "g140_b_Skeleton",
+        "class": "Skeleton",
+        "package": "/Game/DW3/Digimon/Rookies/Guilmon/g140_b_Skeleton"
+      },
+      {
+        "name": "body_0_b_001",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Digimon/Rookies/Guilmon/body_0_b_001"
+      },
+      {
+        "name": "g140_b",
+        "class": "SkeletalMesh",
+        "package": "/Game/DW3/Digimon/Rookies/Guilmon/g140_b",
+        "size_uu": {
+          "x": 32.246286392211914,
+          "y": 30.86498260498047,
+          "z": 38.813079833984375
+        }
+      }
+    ]
+  },
+  {
+    "label": "Renamon",
+    "status": "imported",
+    "dest": "/Game/DW3/Digimon/Rookies/Renamon",
+    "assets": [
+      {
+        "name": "chr391a01",
+        "class": "Texture2D",
+        "package": "/Game/DW3/Digimon/Rookies/Renamon/chr391a01"
+      },
+      {
+        "name": "chr391_with_animations_Skeleton",
+        "class": "Skeleton",
+        "package": "/Game/DW3/Digimon/Rookies/Renamon/chr391_with_animations_Skeleton"
+      },
+      {
+        "name": "chr391a011",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Digimon/Rookies/Renamon/chr391a011"
+      },
+      {
+        "name": "chr391_with_animations",
+        "class": "SkeletalMesh",
+        "package": "/Game/DW3/Digimon/Rookies/Renamon/chr391_with_animations",
+        "size_uu": {
+          "x": 152.06150817871094,
+          "y": 124.1378173828125,
+          "z": 150.0505726635456
+        }
+      }
+    ]
+  },
+  {
+    "label": "Mameo",
+    "status": "imported",
+    "dest": "/Game/DW3/Characters/Mameo",
+    "assets": [
+      {
+        "name": "egg14",
+        "class": "Texture2D",
+        "package": "/Game/DW3/Characters/Mameo/egg14"
+      },
+      {
+        "name": "z008_c00",
+        "class": "Texture2D",
+        "package": "/Game/DW3/Characters/Mameo/z008_c00"
+      },
+      {
+        "name": "z008_f00",
+        "class": "Texture2D",
+        "package": "/Game/DW3/Characters/Mameo/z008_f00"
+      },
+      {
+        "name": "z008_with_animations_Skeleton",
+        "class": "Skeleton",
+        "package": "/Game/DW3/Characters/Mameo/z008_with_animations_Skeleton"
+      },
+      {
+        "name": "egg141",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Characters/Mameo/egg141"
+      },
+      {
+        "name": "face_eyes",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Characters/Mameo/face_eyes"
+      },
+      {
+        "name": "face_mouth",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Characters/Mameo/face_mouth"
+      },
+      {
+        "name": "z008_body",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Characters/Mameo/z008_body"
+      },
+      {
+        "name": "z008_with_animations",
+        "class": "SkeletalMesh",
+        "package": "/Game/DW3/Characters/Mameo/z008_with_animations",
+        "size_uu": {
+          "x": 170.19351196289062,
+          "y": 33.48141670227051,
+          "z": 179.95213413238525
+        }
+      }
+    ]
+  },
+  {
+    "label": "Satoru",
+    "status": "imported",
+    "dest": "/Game/DW3/Characters/Satoru",
+    "assets": [
+      {
+        "name": "banbenwu_body_base",
+        "class": "Texture2D",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_body_base"
+      },
+      {
+        "name": "banbenwu_eye",
+        "class": "Texture2D",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_eye"
+      },
+      {
+        "name": "banbenwu_face_base",
+        "class": "Texture2D",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_face_base"
+      },
+      {
+        "name": "banbenwu_hair_base",
+        "class": "Texture2D",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_hair_base"
+      },
+      {
+        "name": "a4001_m_more_anims_Skeleton",
+        "class": "Skeleton",
+        "package": "/Game/DW3/Characters/Satoru/a4001_m_more_anims_Skeleton"
+      },
+      {
+        "name": "banbenwu_body_m",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_body_m"
+      },
+      {
+        "name": "banbenwu_body_m_LOD2",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_body_m_LOD2"
+      },
+      {
+        "name": "banbenwu_eye_dm",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_eye_dm"
+      },
+      {
+        "name": "banbenwu_face_m",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_face_m"
+      },
+      {
+        "name": "banbenwu_face_m_LOD2",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_face_m_LOD2"
+      },
+      {
+        "name": "banbenwu_hair_m",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_hair_m"
+      },
+      {
+        "name": "banbenwu_hair_m_LOD2",
+        "class": "MaterialInstanceConstant",
+        "package": "/Game/DW3/Characters/Satoru/banbenwu_hair_m_LOD2"
+      },
+      {
+        "name": "a4001_m_more_anims",
+        "class": "SkeletalMesh",
+        "package": "/Game/DW3/Characters/Satoru/a4001_m_more_anims",
+        "size_uu": {
+          "x": 153.63387298583984,
+          "y": 40.79519844055176,
+          "z": 180.0050584077835
+        }
+      }
+    ]
+  }
+]

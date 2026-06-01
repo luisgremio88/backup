@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/Game/DW3/Characters/Mameo/z008_c00",
+    "exists": true,
+    "class": "Texture2D"
+  },
+  {
+    "path": "/Game/DW3/Characters/Mameo/z008_body",
+    "exists": true,
+    "class": "MaterialInstanceConstant"
+  },
+  {
+    "path": "/Game/DW3/Characters/Mameo/z008_f00",
+    "exists": true,
+    "class": "Texture2D"
+  },
+  {
+    "path": "/Game/DW3/Characters/Mameo/z008_with_animations",
+    "exists": true,
+    "class": "SkeletalMesh"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "path": "/Game/DW3/Characters/Mameo/z008_body",
+    "exists": true,
+    "class": "MaterialInstanceConstant"
+  },
+  {
+    "path": "/Game/DW3/Characters/Mameo/z008_c00",
+    "exists": true,
+    "class": "Texture2D"
+  },
+  {
+    "path": "/Game/DW3/Characters/Mameo/z008_f00",
+    "exists": true,
+    "class": "Texture2D"
+  },
+  {
+    "path": "/Game/DW3/Characters/Mameo/z008_with_animations",
+    "exists": true,
+    "class": "SkeletalMesh",
+    "materials": [
+      {
+        "slot": "egg14",
+        "material": "/Game/DW3/Characters/Mameo/egg141.egg141"
+      },
+      {
+        "slot": "z008_body",
+        "material": "/Game/DW3/Characters/Mameo/z008_body.z008_body"
+      },
+      {
+        "slot": "face_eyes",
+        "material": "/Game/DW3/Characters/Mameo/face_eyes.face_eyes"
+      },
+      {
+        "slot": "face_mouth",
+        "material": "/Game/DW3/Characters/Mameo/face_mouth.face_mouth"
+      }
+    ]
+  },
+  {
+    "path": "/Game/DW3/Digimon/Rookies/Kotemon/body_0_b",
+    "exists": true,
+    "class": "MaterialInstanceConstant"
+  },
+  {
+    "path": "/Game/DW3/Digimon/Rookies/Kotemon/body_0_b_LOD2",
+    "exists": true,
+    "class": "MaterialInstanceConstant"
+  },
+  {
+    "path": "/Game/DW3/Digimon/Rookies/Kotemon/longshoushou_base",
+    "exists": true,
+    "class": "Texture2D"
+  },
+  {
+    "path": "/Game/DW3/Digimon/Rookies/Kotemon/g139_m",
+    "exists": true,
+    "class": "SkeletalMesh",
+    "materials": [
+      {
+        "slot": "body_0_b",
+        "material": "/Game/DW3/Digimon/Rookies/Kotemon/body_0_b.body_0_b"
+      },
+      {
+        "slot": "body_0_b_LOD2",
+        "material": "/Game/DW3/Digimon/Rookies/Kotemon/body_0_b_LOD2.body_0_b_LOD2"
+      }
+    ]
+  }
+]

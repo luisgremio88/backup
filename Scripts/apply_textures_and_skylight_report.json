@@ -1,0 +1,68 @@
+{
+  "materials": [
+    {
+      "material": "/Game/DW3/Characters/Mameo/z008_body",
+      "texture": "/Game/DW3/Characters/Mameo/z008_c00",
+      "mat_exists": true,
+      "tex_exists": true,
+      "parameter": "DiffuseColorMap",
+      "before": "/Game/DW3/Characters/Mameo/z008_c00.z008_c00",
+      "after": "/Game/DW3/Characters/Mameo/z008_c00.z008_c00",
+      "set_return": false,
+      "status": "applied"
+    },
+    {
+      "material": "/Game/DW3/Characters/Mameo/face_eyes",
+      "texture": "/Game/DW3/Characters/Mameo/z008_f00",
+      "mat_exists": true,
+      "tex_exists": true,
+      "parameter": "DiffuseColorMap",
+      "before": "/Game/DW3/Characters/Mameo/z008_f00.z008_f00",
+      "after": "/Game/DW3/Characters/Mameo/z008_f00.z008_f00",
+      "set_return": false,
+      "status": "applied"
+    },
+    {
+      "material": "/Game/DW3/Characters/Mameo/face_mouth",
+      "texture": "/Game/DW3/Characters/Mameo/z008_f00",
+      "mat_exists": true,
+      "tex_exists": true,
+      "parameter": "DiffuseColorMap",
+      "before": "/Game/DW3/Characters/Mameo/z008_f00.z008_f00",
+      "after": "/Game/DW3/Characters/Mameo/z008_f00.z008_f00",
+      "set_return": false,
+      "status": "applied"
+    },
+    {
+      "material": "/Game/DW3/Digimon/Rookies/Kotemon/body_0_b",
+      "texture": "/Game/DW3/Digimon/Rookies/Kotemon/longshoushou_base",
+      "mat_exists": true,
+      "tex_exists": true,
+      "parameter": "DiffuseColorMap",
+      "before": "/Game/DW3/Digimon/Rookies/Kotemon/longshoushou_base.longshoushou_base",
+      "after": "/Game/DW3/Digimon/Rookies/Kotemon/longshoushou_base.longshoushou_base",
+      "set_return": false,
+      "status": "applied"
+    },
+    {
+      "material": "/Game/DW3/Digimon/Rookies/Kotemon/body_0_b_LOD2",
+      "texture": "/Game/DW3/Digimon/Rookies/Kotemon/longshoushou_base",
+      "mat_exists": true,
+      "tex_exists": true,
+      "parameter": "DiffuseColorMap",
+      "before": "/Game/DW3/Digimon/Rookies/Kotemon/longshoushou_base.longshoushou_base",
+      "after": "/Game/DW3/Digimon/Rookies/Kotemon/longshoushou_base.longshoushou_base",
+      "set_return": false,
+      "status": "applied"
+    }
+  ],
+  "skylight": {
+    "label": "SkyLight_Test",
+    "location": [
+      0.0,
+      0.0,
+      300.0
+    ],
+    "intensity": 1.0
+  }
+}

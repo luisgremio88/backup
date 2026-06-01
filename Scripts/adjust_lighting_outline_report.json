@@ -1,0 +1,48 @@
+{
+  "outline": {
+    "path": "/Game/DW3/Materials/M_Outline.M_Outline",
+    "world_position_offset_scale": 0.8
+  },
+  "mameo_slots": [
+    {
+      "index": 0,
+      "slot": "egg14",
+      "material": "/Game/DW3/Materials/MI_Mameo_Egg_CelShading.MI_Mameo_Egg_CelShading"
+    },
+    {
+      "index": 1,
+      "slot": "z008_body",
+      "material": "/Game/DW3/Materials/MI_Mameo_Body_CelShading.MI_Mameo_Body_CelShading"
+    },
+    {
+      "index": 2,
+      "slot": "face_eyes",
+      "material": "/Game/DW3/Materials/MI_Mameo_Face_CelShading.MI_Mameo_Face_CelShading"
+    },
+    {
+      "index": 3,
+      "slot": "face_mouth",
+      "material": "/Game/DW3/Materials/MI_Mameo_Face_CelShading.MI_Mameo_Face_CelShading"
+    },
+    {
+      "index": 4,
+      "slot": "Mameo_Outline",
+      "material": "/Game/DW3/Materials/M_Outline.M_Outline"
+    }
+  ],
+  "lights": {
+    "DirectionalLight_Test": {
+      "rotation": [
+        -59.99999999999996,
+        -44.99999999999998,
+        6.361109362927028e-15
+      ],
+      "intensity": 5.0,
+      "color": "<Struct 'Color' (0x0000029B468C25B8) {b: 255, g: 255, r: 255, a: 255}>"
+    },
+    "SkyLight_Test": {
+      "intensity": 2.0,
+      "source_type": "<SkyLightSourceType.SLS_CAPTURED_SCENE: 0>"
+    }
+  }
+}

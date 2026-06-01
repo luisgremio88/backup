@@ -1,0 +1,53 @@
+{
+  "level": "/Game/DW3/Maps/DW3_CharacterTest",
+  "lumen": {
+    "r.DynamicGlobalIlluminationMethod": "already 1 in DefaultEngine.ini",
+    "r.ReflectionMethod": "already 1 in DefaultEngine.ini"
+  },
+  "actors": {
+    "SK_Kotemon_Test": {
+      "location": [
+        150.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    "DirectionalLight_Test": {
+      "location": [
+        -200.0,
+        -300.0,
+        500.0
+      ],
+      "rotation": [
+        -55.0,
+        -25.0,
+        -1.754676902789813e-15
+      ]
+    },
+    "Camera_CharacterTest": {
+      "location": [
+        -400.0,
+        0.0,
+        200.0
+      ],
+      "rotation": [
+        0.0,
+        -13.609731895812216,
+        0.0
+      ]
+    }
+  },
+  "material": {
+    "material": "/Game/DW3/Characters/Mameo/z008_body.z008_body",
+    "texture": "/Game/DW3/Characters/Mameo/z008_c00.z008_c00",
+    "parameter": "DiffuseColorMap",
+    "before": "/Game/DW3/Characters/Mameo/z008_c00.z008_c00",
+    "after": "/Game/DW3/Characters/Mameo/z008_c00.z008_c00",
+    "status": "BaseColor/Diffuse texture confirmed"
+  }
+}

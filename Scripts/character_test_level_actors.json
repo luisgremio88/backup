@@ -1,0 +1,55 @@
+[
+  {
+    "label": "SM_TestFloor",
+    "class": "StaticMeshActor",
+    "location": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "static_mesh": "/Engine/BasicShapes/Plane.Plane",
+    "scale": {
+      "x": 10.0,
+      "y": 10.0,
+      "z": 1.0
+    }
+  },
+  {
+    "label": "SK_Mameo_Test",
+    "class": "SkeletalMeshActor",
+    "location": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "skeletal_mesh": "/Game/DW3/Characters/Mameo/z008_with_animations.z008_with_animations"
+  },
+  {
+    "label": "SK_Kotemon_Test",
+    "class": "SkeletalMeshActor",
+    "location": {
+      "x": 200.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "skeletal_mesh": "/Game/DW3/Digimon/Rookies/Kotemon/g139_m.g139_m"
+  },
+  {
+    "label": "DirectionalLight_Test",
+    "class": "DirectionalLight",
+    "location": {
+      "x": -200.0,
+      "y": -300.0,
+      "z": 500.0
+    }
+  },
+  {
+    "label": "Camera_CharacterTest",
+    "class": "CameraActor",
+    "location": {
+      "x": -500.0,
+      "y": 0.0,
+      "z": 150.0
+    }
+  }
+]

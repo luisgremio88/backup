@@ -1,0 +1,66 @@
+[
+  {
+    "label": "Kotemon",
+    "source": "C:\\Projects\\DW3Remake\\Content\\DW3\\Digimon\\Rookies\\Mobile - Digimon New Century - Rookie Digimon - Kotemon\\Kotemon\\g139_m.fbx",
+    "dest": "/Game/DW3/Digimon/Rookies/Kotemon",
+    "status": "error",
+    "error": "'AssetData' object has no attribute 'object_path'",
+    "assets": []
+  },
+  {
+    "label": "Monmon",
+    "source": "C:\\Projects\\DW3Remake\\Content\\DW3\\Digimon\\Rookies\\Mobile - Digital Beast (Bootleg) - Rookie Digimon - Monmon\\Monmon\\1780006101_skin.prefab.fbx",
+    "dest": "/Game/DW3/Digimon/Rookies/Monmon",
+    "status": "error",
+    "error": "'AssetData' object has no attribute 'object_path'",
+    "assets": []
+  },
+  {
+    "label": "Patamon",
+    "source": "C:\\Projects\\DW3Remake\\Content\\DW3\\Digimon\\Rookies\\Mobile - Digimon Links - Rookie Digimon - Patamon _ Tsukaimon\\Patamon Tsukaimon\\chr096 With Animations.fbx",
+    "dest": "/Game/DW3/Digimon/Rookies/Patamon",
+    "status": "error",
+    "error": "'AssetData' object has no attribute 'object_path'",
+    "assets": []
+  },
+  {
+    "label": "Agumon",
+    "source": "C:\\Projects\\DW3Remake\\Content\\DW3\\Digimon\\Rookies\\Mobile - Digimon Links - Rookie Digimon - Agumon _ BlackAgumon\\Agumon BlackAgumon\\chr050 With Animations.fbx",
+    "dest": "/Game/DW3/Digimon/Rookies/Agumon",
+    "status": "error",
+    "error": "'AssetData' object has no attribute 'object_path'",
+    "assets": []
+  },
+  {
+    "label": "Guilmon",
+    "source": "C:\\Projects\\DW3Remake\\Content\\DW3\\Digimon\\Rookies\\Mobile - Digimon New Century - Rookie Digimon - Guilmon\\Guilmon\\g140_b.fbx",
+    "dest": "/Game/DW3/Digimon/Rookies/Guilmon",
+    "status": "error",
+    "error": "'AssetData' object has no attribute 'object_path'",
+    "assets": []
+  },
+  {
+    "label": "Renamon",
+    "source": "C:\\Projects\\DW3Remake\\Content\\DW3\\Digimon\\Rookies\\Mobile - Digimon Links - Rookie Digimon - Renamon\\Renamon\\chr391 with animations.fbx",
+    "dest": "/Game/DW3/Digimon/Rookies/Renamon",
+    "status": "error",
+    "error": "'AssetData' object has no attribute 'object_path'",
+    "assets": []
+  },
+  {
+    "label": "Mameo",
+    "source": "C:\\Projects\\DW3Remake\\Content\\DW3\\Characters\\PlayStation Vita - Digimon World_ Next Order - Characters - Mameo\\Mameo\\z008 with animations.fbx",
+    "dest": "/Game/DW3/Characters/Mameo",
+    "status": "error",
+    "error": "'AssetData' object has no attribute 'object_path'",
+    "assets": []
+  },
+  {
+    "label": "Satoru",
+    "source": "C:\\Projects\\DW3Remake\\Content\\DW3\\Characters\\Mobile - Digimon New Century - Characters - Satoru Sakamoto\\Satoru Sakamoto\\a4001_m more anims.fbx",
+    "dest": "/Game/DW3/Characters/Satoru",
+    "status": "error",
+    "error": "'AssetData' object has no attribute 'object_path'",
+    "assets": []
+  }
+]

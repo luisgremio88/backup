@@ -1,0 +1,109 @@
+{
+  "material_instances": [
+    {
+      "path": "/Game/DW3/Materials/MI_Mameo_Egg_CelShading.MI_Mameo_Egg_CelShading",
+      "texture": "/Game/DW3/Characters/Mameo/egg14.egg14",
+      "created": true
+    },
+    {
+      "path": "/Game/DW3/Materials/MI_Mameo_Body_CelShading.MI_Mameo_Body_CelShading",
+      "texture": "/Game/DW3/Characters/Mameo/z008_c00.z008_c00",
+      "created": true
+    },
+    {
+      "path": "/Game/DW3/Materials/MI_Mameo_Face_CelShading.MI_Mameo_Face_CelShading",
+      "texture": "/Game/DW3/Characters/Mameo/z008_f00.z008_f00",
+      "created": true
+    }
+  ],
+  "mesh_slots": [
+    {
+      "mesh": "Mameo",
+      "index": 0,
+      "slot": "egg14",
+      "old": "/Game/DW3/Characters/Mameo/egg141.egg141",
+      "new": "/Game/DW3/Materials/MI_Mameo_Egg_CelShading.MI_Mameo_Egg_CelShading"
+    },
+    {
+      "mesh": "Mameo",
+      "index": 1,
+      "slot": "z008_body",
+      "old": "/Game/DW3/Characters/Mameo/M_z008_body_BaseColor.M_z008_body_BaseColor",
+      "new": "/Game/DW3/Materials/MI_Mameo_Body_CelShading.MI_Mameo_Body_CelShading"
+    },
+    {
+      "mesh": "Mameo",
+      "index": 2,
+      "slot": "face_eyes",
+      "old": "/Game/DW3/Characters/Mameo/M_z008_face_BaseColor.M_z008_face_BaseColor",
+      "new": "/Game/DW3/Materials/MI_Mameo_Face_CelShading.MI_Mameo_Face_CelShading"
+    },
+    {
+      "mesh": "Mameo",
+      "index": 3,
+      "slot": "face_mouth",
+      "old": "/Game/DW3/Characters/Mameo/M_z008_face_BaseColor.M_z008_face_BaseColor",
+      "new": "/Game/DW3/Materials/MI_Mameo_Face_CelShading.MI_Mameo_Face_CelShading"
+    },
+    {
+      "mesh": "Kotemon",
+      "index": 0,
+      "slot": "body_0_b",
+      "old": "/Game/DW3/Materials/M_CelShading.M_CelShading",
+      "new": "/Game/DW3/Materials/M_CelShading.M_CelShading"
+    },
+    {
+      "mesh": "Kotemon",
+      "index": 1,
+      "slot": "body_0_b_LOD2",
+      "old": "/Game/DW3/Materials/M_Outline.M_Outline",
+      "new": "/Game/DW3/Materials/M_Outline.M_Outline"
+    }
+  ],
+  "actors": {
+    "SK_Mameo_Test": {
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_pitch_yaw_roll": [
+        7.016709298534872e-15,
+        180.0,
+        180.0
+      ]
+    },
+    "SK_Kotemon_Test": {
+      "location": [
+        200.0,
+        0.0,
+        0.0
+      ],
+      "rotation_pitch_yaw_roll": [
+        7.016709298534872e-15,
+        180.0,
+        180.0
+      ]
+    },
+    "DirectionalLight_Test": {
+      "rotation_pitch_yaw_roll": [
+        7.0167092985348736e-15,
+        180.0,
+        134.99999999999997
+      ],
+      "intensity": 10.0
+    },
+    "Camera_CharacterTest": {
+      "location": [
+        0.0,
+        -400.0,
+        150.0
+      ],
+      "rotation_pitch_yaw_roll": [
+        90.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

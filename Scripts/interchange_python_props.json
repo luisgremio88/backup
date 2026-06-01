@@ -1,0 +1,747 @@
+{
+  "names": [
+    "InterchangeActorFactory",
+    "InterchangeActorFactoryNode",
+    "InterchangeAnimSequenceFactory",
+    "InterchangeAnimSequenceFactoryNode",
+    "InterchangeAnimatedProperty",
+    "InterchangeAnimationPayLoadKey",
+    "InterchangeAnimationPayLoadType",
+    "InterchangeAnimationRange",
+    "InterchangeAnimationTrackBaseNode",
+    "InterchangeAnimationTrackNode",
+    "InterchangeAnimationTrackSetFactory",
+    "InterchangeAnimationTrackSetFactoryNode",
+    "InterchangeAnimationTrackSetInstanceNode",
+    "InterchangeAnimationTrackSetNode",
+    "InterchangeAssetImportData",
+    "InterchangeAudioSoundWaveFactory",
+    "InterchangeAudioSoundWaveFactoryNode",
+    "InterchangeAudioSoundWaveNode",
+    "InterchangeAudioTranslatorBase",
+    "InterchangeAudioTranslator_AIF",
+    "InterchangeAudioTranslator_AIFF",
+    "InterchangeAudioTranslator_FLAC",
+    "InterchangeAudioTranslator_MP3",
+    "InterchangeAudioTranslator_OGG",
+    "InterchangeAudioTranslator_OPUS",
+    "InterchangeAudioTranslator_WAV",
+    "InterchangeBaseLightFactoryNode",
+    "InterchangeBaseLightNode",
+    "InterchangeBaseMaterialFactoryNode",
+    "InterchangeBaseNode",
+    "InterchangeBaseNodeContainer",
+    "InterchangeBlueprintPipelineBase",
+    "InterchangeBlueprintPipelineBaseFactory",
+    "InterchangeCameraActorFactory",
+    "InterchangeCameraProjectionType",
+    "InterchangeCardsPipeline",
+    "InterchangeCineCameraActorFactory",
+    "InterchangeCineCameraFactoryNode",
+    "InterchangeCommonPipelineDataFactoryNode",
+    "InterchangeContentImportSettings",
+    "InterchangeCoordinateSystemPolicy",
+    "InterchangeDDSTranslator",
+    "InterchangeDecalActorFactory",
+    "InterchangeDecalActorFactoryNode",
+    "InterchangeDecalMaterialFactoryNode",
+    "InterchangeDecalMaterialNode",
+    "InterchangeDecalNode",
+    "InterchangeDialogOverride",
+    "InterchangeDirectionalLightFactoryNode",
+    "InterchangeDirectionalLightNode",
+    "InterchangeEditorBlueprintPipelineBase",
+    "InterchangeEditorBlueprintPipelineBaseFactory",
+    "InterchangeEditorPipelineBase",
+    "InterchangeEditorScriptLibrary",
+    "InterchangeEditorSettings",
+    "InterchangeFactoryAssetType",
+    "InterchangeFactoryBase",
+    "InterchangeFactoryBaseNode",
+    "InterchangeFbxTranslator",
+    "InterchangeFbxTranslatorSettings",
+    "InterchangeFilePickerBase",
+    "InterchangeFilePickerGeneric",
+    "InterchangeFilePickerParameters",
+    "InterchangeForceMeshType",
+    "InterchangeFunctionCallShaderNode",
+    "InterchangeGLTFPipeline",
+    "InterchangeGLTFTranslator",
+    "InterchangeGenericAnimationPipeline",
+    "InterchangeGenericAssetsPipeline",
+    "InterchangeGenericAudioPipeline",
+    "InterchangeGenericCommonMeshesProperties",
+    "InterchangeGenericCommonSkeletalMeshesAndAnimationsProperties",
+    "InterchangeGenericGroomPipeline",
+    "InterchangeGenericLevelPipeline",
+    "InterchangeGenericMaterialPipeline",
+    "InterchangeGenericMeshPipeline",
+    "InterchangeGenericTexturePipeline",
+    "InterchangeGeometryCacheFactory",
+    "InterchangeGeometryCacheFactoryNode",
+    "InterchangeGeometryCacheNode",
+    "InterchangeGraphInspectorPipeline",
+    "InterchangeGroomCacheAttributes",
+    "InterchangeGroomCacheFactory",
+    "InterchangeGroomCacheFactoryNode",
+    "InterchangeGroomCacheImportType",
+    "InterchangeGroomFactory",
+    "InterchangeGroomFactoryNode",
+    "InterchangeGroomNode",
+    "InterchangeGroomPayLoadType",
+    "InterchangeGroomPayloadKey",
+    "InterchangeGroup",
+    "InterchangeHeterogeneousVolumeActorFactory",
+    "InterchangeHeterogeneousVolumeActorFactoryNode",
+    "InterchangeIESTranslator",
+    "InterchangeImageWrapperTranslator",
+    "InterchangeImportSettings",
+    "InterchangeImportTestPlan",
+    "InterchangeImportTestPlanFactory",
+    "InterchangeImportTestStepBase",
+    "InterchangeImportTestStepImport",
+    "InterchangeImportTestStepReimport",
+    "InterchangeInstancedStaticMeshComponentFactoryNode",
+    "InterchangeInstancedStaticMeshComponentNode",
+    "InterchangeJPGTranslator",
+    "InterchangeLevelFactory",
+    "InterchangeLevelFactoryNode",
+    "InterchangeLevelInstanceActorFactory",
+    "InterchangeLevelInstanceActorFactoryNode",
+    "InterchangeLevelSequenceFactory",
+    "InterchangeLevelSequenceFactoryNode",
+    "InterchangeLevelUserData",
+    "InterchangeLightActorFactory",
+    "InterchangeLightFactoryNode",
+    "InterchangeLightNode",
+    "InterchangeLightUnits",
+    "InterchangeLodSceneNodeContainer",
+    "InterchangeManager",
+    "InterchangeMaterialExpressionFactoryNode",
+    "InterchangeMaterialFactory",
+    "InterchangeMaterialFactoryNode",
+    "InterchangeMaterialFunctionCallExpressionFactoryNode",
+    "InterchangeMaterialFunctionFactory",
+    "InterchangeMaterialFunctionFactoryNode",
+    "InterchangeMaterialImportOption",
+    "InterchangeMaterialInstanceFactoryNode",
+    "InterchangeMaterialInstanceNode",
+    "InterchangeMaterialReferenceFactoryNode",
+    "InterchangeMaterialReferenceNode",
+    "InterchangeMaterialSearchLocation",
+    "InterchangeMaterialXBSDF",
+    "InterchangeMaterialXEDF",
+    "InterchangeMaterialXPipeline",
+    "InterchangeMaterialXShaders",
+    "InterchangeMaterialXTranslator",
+    "InterchangeMaterialXVDF",
+    "InterchangeMeshActorFactoryNode",
+    "InterchangeMeshCollision",
+    "InterchangeMeshFactoryNode",
+    "InterchangeMeshGeometry",
+    "InterchangeMeshInstance",
+    "InterchangeMeshLODContainerNode",
+    "InterchangeMeshNode",
+    "InterchangeMeshPayLoadKey",
+    "InterchangeMeshPayLoadType",
+    "InterchangeMeshUtilities",
+    "InterchangeMotionVectorsHandling",
+    "InterchangeNodeContainerType",
+    "InterchangeNodeUserInterfaceContext",
+    "InterchangeOBJTranslator",
+    "InterchangePSDTranslator",
+    "InterchangePerTranslatorDialogOverride",
+    "InterchangePhysicalCameraFactoryNode",
+    "InterchangePhysicalCameraNode",
+    "InterchangePhysicsAssetFactory",
+    "InterchangePhysicsAssetFactoryNode",
+    "InterchangePipelineBase",
+    "InterchangePipelineBaseFactory",
+    "InterchangePipelineConfigurationBase",
+    "InterchangePipelineConfigurationDialogResult",
+    "InterchangePipelineConfigurationGeneric",
+    "InterchangePipelineMeshesUtilities",
+    "InterchangePipelineMeshesUtilitiesContext",
+    "InterchangePipelinePropertyStatePerContext",
+    "InterchangePipelinePropertyStates",
+    "InterchangePipelineStack",
+    "InterchangePipelineStackOverride",
+    "InterchangePipelineTask",
+    "InterchangePointLightFactoryNode",
+    "InterchangePointLightNode",
+    "InterchangeProjectSettings",
+    "InterchangeProjectSettingsScript",
+    "InterchangePropertyTracks",
+    "InterchangePythonPipelineAsset",
+    "InterchangePythonPipelineAssetFactory",
+    "InterchangePythonPipelineBase",
+    "InterchangeRectLightFactoryNode",
+    "InterchangeRectLightNode",
+    "InterchangeSceneComponentFactoryNode",
+    "InterchangeSceneComponentNode",
+    "InterchangeSceneHierarchyType",
+    "InterchangeSceneImportAsset",
+    "InterchangeSceneImportAssetFactory",
+    "InterchangeSceneImportAssetFactoryNode",
+    "InterchangeSceneImportSettings",
+    "InterchangeSceneNode",
+    "InterchangeSceneVariantSetsFactory",
+    "InterchangeSceneVariantSetsFactoryNode",
+    "InterchangeSceneVariantSetsNode",
+    "InterchangeShaderGraphNode",
+    "InterchangeShaderNode",
+    "InterchangeShaderPortsAPI",
+    "InterchangeSkeletalAnimationTrackNode",
+    "InterchangeSkeletalMeshActorFactory",
+    "InterchangeSkeletalMeshContentType",
+    "InterchangeSkeletalMeshFactory",
+    "InterchangeSkeletalMeshFactoryNode",
+    "InterchangeSkeletalMeshLodDataNode",
+    "InterchangeSkeletonFactory",
+    "InterchangeSkeletonFactoryNode",
+    "InterchangeSkyLightActorFactory",
+    "InterchangeSkyLightFactoryNode",
+    "InterchangeSkyLightNode",
+    "InterchangeSkyLightSourceType",
+    "InterchangeSourceData",
+    "InterchangeSourceNode",
+    "InterchangeSparseVolumeTextureFactory",
+    "InterchangeSparseVolumeTextureFactoryNode",
+    "InterchangeSparseVolumeTextureFormat",
+    "InterchangeSparseVolumeTexturePipeline",
+    "InterchangeSpecularProfileFactory",
+    "InterchangeSpecularProfileFactoryNode",
+    "InterchangeSpecularProfileNode",
+    "InterchangeSpotLightFactoryNode",
+    "InterchangeSpotLightNode",
+    "InterchangeStackInfo",
+    "InterchangeStandardCameraFactoryNode",
+    "InterchangeStandardCameraNode",
+    "InterchangeStaticMeshActorFactory",
+    "InterchangeStaticMeshFactory",
+    "InterchangeStaticMeshFactoryNode",
+    "InterchangeStaticMeshLodDataNode",
+    "InterchangeTestFunction",
+    "InterchangeTestPlanPipelineSettings",
+    "InterchangeTestScreenshotParameters",
+    "InterchangeTestsBlueprintFunctionLibrary",
+    "InterchangeTexture2DArrayFactoryNode",
+    "InterchangeTexture2DArrayNode",
+    "InterchangeTexture2DFactoryNode",
+    "InterchangeTexture2DNode",
+    "InterchangeTextureBlurNode",
+    "InterchangeTextureColorSpace",
+    "InterchangeTextureCubeArrayFactoryNode",
+    "InterchangeTextureCubeArrayNode",
+    "InterchangeTextureCubeFactoryNode",
+    "InterchangeTextureCubeNode",
+    "InterchangeTextureFactory",
+    "InterchangeTextureFactoryNode",
+    "InterchangeTextureFilterMode",
+    "InterchangeTextureLightProfileFactoryNode",
+    "InterchangeTextureLightProfileNode",
+    "InterchangeTextureNode",
+    "InterchangeTextureWrapMode",
+    "InterchangeTextureWriter",
+    "InterchangeTransformAnimationTrackNode",
+    "InterchangeTranslatorAssetType",
+    "InterchangeTranslatorBase",
+    "InterchangeTranslatorPipelines",
+    "InterchangeTranslatorSettings",
+    "InterchangeTranslatorType",
+    "InterchangeUEJPEGTranslator",
+    "InterchangeUsdPrimvar",
+    "InterchangeUserData",
+    "InterchangeUserDefinedAttributeInfo",
+    "InterchangeUserDefinedAttributesAPI",
+    "InterchangeVariantSetNode",
+    "InterchangeVertexColorImportOption",
+    "InterchangeVolumeGridNode",
+    "InterchangeVolumeNode",
+    "InterchangeVolumeTextureFactoryNode",
+    "InterchangeVolumeTextureNode",
+    "InterchangeVolumeTranslatorSettings",
+    "InterchangeWriterBase",
+    "MetaHumanInterchangeDnaTranslator"
+  ],
+  "interesting": {
+    "InterchangeBlueprintPipelineBaseFactory": [
+      {
+        "name": "asset_import_task",
+        "value": "None"
+      },
+      {
+        "name": "automated_import_data",
+        "value": "None"
+      },
+      {
+        "name": "editor_import",
+        "value": "False"
+      }
+    ],
+    "InterchangeContentImportSettings": [
+      {
+        "name": "import_dialog_class",
+        "value": "None"
+      },
+      {
+        "name": "show_import_dialog",
+        "value": "True"
+      },
+      {
+        "name": "show_import_dialog_override",
+        "value": "{}"
+      },
+      {
+        "name": "show_reimport_dialog",
+        "value": "False"
+      }
+    ],
+    "InterchangeDialogOverride": [
+      {
+        "name": "per_translator_import_dialog_override",
+        "value": "[]"
+      },
+      {
+        "name": "show_import_dialog",
+        "value": "True"
+      },
+      {
+        "name": "show_reimport_dialog",
+        "value": "False"
+      }
+    ],
+    "InterchangeEditorBlueprintPipelineBaseFactory": [
+      {
+        "name": "asset_import_task",
+        "value": "None"
+      },
+      {
+        "name": "automated_import_data",
+        "value": "None"
+      },
+      {
+        "name": "editor_import",
+        "value": "False"
+      }
+    ],
+    "InterchangeEditorSettings": [
+      {
+        "name": "show_import_dialog_at_reimport",
+        "value": "False"
+      }
+    ],
+    "InterchangeGenericAnimationPipeline": [
+      {
+        "name": "do_not_import_curve_with_zero",
+        "value": "False"
+      },
+      {
+        "name": "frame_import_range",
+        "value": "<Struct 'Int32Interval' (0x000001A461B7B96C) {min: 0, max: 0}>"
+      },
+      {
+        "name": "import_animations",
+        "value": "True"
+      },
+      {
+        "name": "import_bone_tracks",
+        "value": "True"
+      },
+      {
+        "name": "import_custom_attribute",
+        "value": "True"
+      },
+      {
+        "name": "material_curve_suffixes",
+        "value": "[\"_mat\"]"
+      },
+      {
+        "name": "set_material_drive_parameter_on_custom_attribute",
+        "value": "False"
+      }
+    ],
+    "InterchangeGenericAssetsPipeline": [
+      {
+        "name": "common_meshes_properties",
+        "value": "<Object '/Engine/Transient.InterchangeGenericAssetsPipeline_0:CommonMeshesProperties' (0x000001A3F29F7E00) Class 'InterchangeGenericCommonMeshesProperties'>"
+      },
+      {
+        "name": "common_skeletal_meshes_and_animations_properties",
+        "value": "<Object '/Engine/Transient.InterchangeGenericAssetsPipeline_0:CommonSkeletalMeshesAndAnimationsProperties' (0x000001A3F29F8400) Class 'InterchangeGenericCommonSkeletalMeshesAndAnimationsProperties'>"
+      },
+      {
+        "name": "import_offset_rotation",
+        "value": "<Struct 'Rotator' (0x000001A461C6EE98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>"
+      },
+      {
+        "name": "import_offset_translation",
+        "value": "<Struct 'Vector' (0x000001A461C6EE80) {x: 0.000000, y: 0.000000, z: 0.000000}>"
+      },
+      {
+        "name": "import_offset_uniform_scale",
+        "value": "1.0"
+      },
+      {
+        "name": "material_pipeline",
+        "value": "<Object '/Engine/Transient.InterchangeGenericAssetsPipeline_0:MaterialPipeline' (0x000001A461B7BA00) Class 'InterchangeGenericMaterialPipeline'>"
+      },
+      {
+        "name": "mesh_pipeline",
+        "value": "<Object '/Engine/Transient.InterchangeGenericAssetsPipeline_0:MeshPipeline' (0x000001A461C6E100) Class 'InterchangeGenericMeshPipeline'>"
+      },
+      {
+        "name": "reimport_strategy",
+        "value": "<ReimportStrategyFlags.APPLY_NO_PROPERTIES: 0>"
+      }
+    ],
+    "InterchangeGenericAudioPipeline": [
+      {
+        "name": "import_sounds",
+        "value": "True"
+      }
+    ],
+    "InterchangeGenericCommonMeshesProperties": [
+      {
+        "name": "auto_detect_mesh_type",
+        "value": "True"
+      },
+      {
+        "name": "bake_meshes",
+        "value": "True"
+      },
+      {
+        "name": "bake_pivot_meshes",
+        "value": "False"
+      },
+      {
+        "name": "force_all_mesh_as_type",
+        "value": "<InterchangeForceMeshType.IFMT_NONE: 0>"
+      },
+      {
+        "name": "import_lods",
+        "value": "True"
+      },
+      {
+        "name": "import_sockets",
+        "value": "True"
+      },
+      {
+        "name": "vertex_color_import_option",
+        "value": "<InterchangeVertexColorImportOption.IVCIO_REPLACE: 0>"
+      }
+    ],
+    "InterchangeGenericCommonSkeletalMeshesAndAnimationsProperties": [
+      {
+        "name": "convert_statics_with_morph_targets_to_skeletals",
+        "value": "False"
+      },
+      {
+        "name": "import_meshes_in_bone_hierarchy",
+        "value": "True"
+      },
+      {
+        "name": "import_only_animations",
+        "value": "False"
+      }
+    ],
+    "InterchangeGenericGroomPipeline": [
+      {
+        "name": "enable_groom_types_import",
+        "value": "False"
+      },
+      {
+        "name": "import_groom_cache_type",
+        "value": "<InterchangeGroomCacheImportType.ALL: 3>"
+      },
+      {
+        "name": "import_groom_caches",
+        "value": "True"
+      },
+      {
+        "name": "import_grooms",
+        "value": "True"
+      }
+    ],
+    "InterchangeGenericLevelPipeline": [
+      {
+        "name": "force_reimport_deleted_actors",
+        "value": "False"
+      },
+      {
+        "name": "force_reimport_deleted_assets",
+        "value": "False"
+      },
+      {
+        "name": "reimport_property_strategy",
+        "value": "<ReimportStrategyFlags.APPLY_NO_PROPERTIES: 0>"
+      }
+    ],
+    "InterchangeGenericMaterialPipeline": [
+      {
+        "name": "create_material_instance_for_parent",
+        "value": "False"
+      },
+      {
+        "name": "identify_duplicate_materials",
+        "value": "False"
+      },
+      {
+        "name": "import_materials",
+        "value": "True"
+      },
+      {
+        "name": "material_import",
+        "value": "<InterchangeMaterialImportOption.IMPORT_AS_MATERIALS: 0>"
+      },
+      {
+        "name": "parent_material",
+        "value": "<Struct 'SoftObjectPath' (0x000001A461B7C188) {}>"
+      },
+      {
+        "name": "sparse_volume_texture_pipeline",
+        "value": "<Object '/Engine/Transient.InterchangeGenericMaterialPipeline_0:SparseVolumeTexturePipeline' (0x000001A461ABC940) Class 'InterchangeSparseVolumeTexturePipeline'>"
+      },
+      {
+        "name": "texture_pipeline",
+        "value": "<Object '/Engine/Transient.InterchangeGenericMaterialPipeline_0:TexturePipeline' (0x000001A461D38200) Class 'InterchangeGenericTexturePipeline'>"
+      }
+    ],
+    "InterchangeGenericMeshPipeline": [
+      {
+        "name": "build_scale3d",
+        "value": "<Struct 'Vector' (0x000001A461C6DFB0) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+      },
+      {
+        "name": "combine_skeletal_meshes",
+        "value": "True"
+      },
+      {
+        "name": "combine_static_meshes",
+        "value": "False"
+      },
+      {
+        "name": "compressed_texture_coordinates_number_of_bits",
+        "value": "10"
+      },
+      {
+        "name": "distance_field_replacement_mesh",
+        "value": "None"
+      },
+      {
+        "name": "distance_field_resolution_scale",
+        "value": "1.0"
+      },
+      {
+        "name": "import_collision_according_to_mesh_name",
+        "value": "True"
+      },
+      {
+        "name": "import_geometry_caches",
+        "value": "True"
+      },
+      {
+        "name": "import_morph_targets",
+        "value": "True"
+      },
+      {
+        "name": "import_skeletal_meshes",
+        "value": "True"
+      },
+      {
+        "name": "import_static_meshes",
+        "value": "True"
+      },
+      {
+        "name": "import_vertex_attributes",
+        "value": "False"
+      },
+      {
+        "name": "max_lumen_mesh_cards",
+        "value": "12"
+      },
+      {
+        "name": "skeletal_mesh_import_content_type",
+        "value": "<InterchangeSkeletalMeshContentType.ALL: 0>"
+      },
+      {
+        "name": "store_imported_vertex_numbers",
+        "value": "False"
+      }
+    ],
+    "InterchangeGenericTexturePipeline": [
+      {
+        "name": "detect_normal_map_texture",
+        "value": "True"
+      },
+      {
+        "name": "file_extensions_to_import_as_long_lat_cubemap",
+        "value": "set([\"hdr\"])"
+      },
+      {
+        "name": "import_textures",
+        "value": "True"
+      },
+      {
+        "name": "import_udi_ms",
+        "value": "True"
+      }
+    ],
+    "InterchangeGroup": [
+      {
+        "name": "show_import_dialog",
+        "value": "True"
+      },
+      {
+        "name": "show_import_dialog_override",
+        "value": "{}"
+      },
+      {
+        "name": "show_reimport_dialog",
+        "value": "False"
+      }
+    ],
+    "InterchangeImportSettings": [
+      {
+        "name": "import_dialog_class",
+        "value": "None"
+      },
+      {
+        "name": "show_import_dialog",
+        "value": "True"
+      },
+      {
+        "name": "show_reimport_dialog",
+        "value": "False"
+      }
+    ],
+    "InterchangeImportTestPlanFactory": [
+      {
+        "name": "asset_import_task",
+        "value": "None"
+      },
+      {
+        "name": "automated_import_data",
+        "value": "None"
+      },
+      {
+        "name": "editor_import",
+        "value": "False"
+      }
+    ],
+    "InterchangeLevelUserData": [
+      {
+        "name": "scene_import_paths",
+        "value": "[]"
+      }
+    ],
+    "InterchangePerTranslatorDialogOverride": [
+      {
+        "name": "show_import_dialog",
+        "value": "True"
+      },
+      {
+        "name": "show_reimport_dialog",
+        "value": "False"
+      }
+    ],
+    "InterchangePipelineBaseFactory": [
+      {
+        "name": "asset_import_task",
+        "value": "None"
+      },
+      {
+        "name": "automated_import_data",
+        "value": "None"
+      },
+      {
+        "name": "editor_import",
+        "value": "False"
+      }
+    ],
+    "InterchangePipelineMeshesUtilitiesContext": [
+      {
+        "name": "convert_skeletal_mesh_to_static_mesh",
+        "value": "False"
+      },
+      {
+        "name": "convert_static_mesh_to_skeletal_mesh",
+        "value": "False"
+      },
+      {
+        "name": "convert_statics_with_morph_targets_to_skeletals",
+        "value": "False"
+      },
+      {
+        "name": "ignore_static_meshes",
+        "value": "False"
+      },
+      {
+        "name": "import_meshes_in_bone_hierarchy",
+        "value": "True"
+      }
+    ],
+    "InterchangePipelinePropertyStates": [
+      {
+        "name": "import_states",
+        "value": "<Struct 'InterchangePipelinePropertyStatePerContext' (0x000001A45AF8286B) {visible: True}>"
+      },
+      {
+        "name": "reimport_states",
+        "value": "<Struct 'InterchangePipelinePropertyStatePerContext' (0x000001A45AF8286C) {visible: True}>"
+      }
+    ],
+    "InterchangeProjectSettings": [
+      {
+        "name": "content_import_settings",
+        "value": "<Struct 'InterchangeContentImportSettings' (0x000001A461C6F968) {pipeline_stacks: ((\"Assets\", (Pipelines=(\"/Interchange/Pipelines/DefaultAssetsPipeline.DefaultAssetsPipeline\"),PerTranslatorPipelines=((Translator=\"/Script/InterchangeImport.InterchangeMaterialXTranslator\",Pipelines=(\"/Interchange/Pipelines/DefaultAssetsPipeline.DefaultAssetsPipeline\",\"/Interchange/Pipelines/DefaultMaterialXPipeline.DefaultMaterialXPipeline\")),(Translator=\"/Script/InterchangeImport.InterchangeGLTFTranslator\",Pipelines=(\"/Interchange/Pipelines/DefaultGLTFAssetsPipeline.DefaultGLTFAssetsPipeline\",\"/Interchange/Pipelines/DefaultGLTFPipeline.DefaultGLTFPipeline\"))))),(\"Materials\", (Pipelines=(\"/Interchange/Pipelines/DefaultMaterialPipeline.DefaultMaterialPipeline\"),PerTranslatorPipelines=((Translator=\"/Script/InterchangeImport.InterchangeMaterialXTranslator\",Pipelines=(\"/Interchange/Pipelines/DefaultMaterialPipeline.DefaultMaterialPipeline\",\"/Interchange/Pipelines/DefaultMaterialXPipeline.DefaultMaterialXPipeline\"))))),(\"Textures\", (Pipelines=(\"/Interchange/Pipelines/DefaultTexturePipeline.DefaultTexturePipeline\"))),(\"Audio\", (Pipelines=(\"/Interchange/Pipelines/DefaultAudioPipeline.DefaultAudioPipeline\")))), default_pipeline_stack: \"Assets\", import_dialog_class: \"/Script/InterchangeEditorPipelines.InterchangePipelineConfigurationGeneric\", show_import_dialog: True, show_reimport_dialog: False, default_pipeline_stack_override: ((Materials, \"Materials\"),(Textures, \"Textures\"),(Sounds, \"Audio\")), show_import_dialog_override: ((Textures, (bShowImportDialog=False)))}>"
+      },
+      {
+        "name": "scene_import_settings",
+        "value": "<Struct 'InterchangeSceneImportSettings' (0x000001A461C6FAA0) {pipeline_stacks: ((\"Scene\", (Pipelines=(\"/Interchange/Pipelines/DefaultSceneAssetsPipeline.DefaultSceneAssetsPipeline\",\"/Interchange/Pipelines/DefaultSceneLevelPipeline.DefaultSceneLevelPipeline\"),PerTranslatorPipelines=((Translator=\"/Script/InterchangeImport.InterchangeMaterialXTranslator\",Pipelines=(\"/Interchange/Pipelines/DefaultSceneAssetsPipeline.DefaultSceneAssetsPipeline\",\"/Interchange/Pipelines/DefaultSceneLevelPipeline.DefaultSceneLevelPipeline\",\"/Interchange/Pipelines/DefaultMaterialXPipeline.DefaultMaterialXPipeline\")),(Translator=\"/Script/InterchangeImport.InterchangeGLTFTranslator\",Pipelines=(\"/Interchange/Pipelines/DefaultGLTFSceneAssetsPipeline.DefaultGLTFSceneAssetsPipeline\",\"/Interchange/Pipelines/DefaultSceneLevelPipeline.DefaultSceneLevelPipeline\",\"/Interchange/Pipelines/DefaultGLTFPipeline.DefaultGLTFPipeline\")))))), default_pipeline_stack: \"Scene\", import_dialog_class: \"/Script/InterchangeEditorPipelines.InterchangePipelineConfigurationGeneric\", show_import_dialog: True, show_reimport_dialog: False, per_translator_dialog_override: }>"
+      },
+      {
+        "name": "static_mesh_use_smooth_edges_if_smoothing_information_is_missing",
+        "value": "True"
+      }
+    ],
+    "InterchangePythonPipelineAssetFactory": [
+      {
+        "name": "asset_import_task",
+        "value": "None"
+      },
+      {
+        "name": "automated_import_data",
+        "value": "None"
+      },
+      {
+        "name": "editor_import",
+        "value": "False"
+      }
+    ],
+    "InterchangeSceneImportSettings": [
+      {
+        "name": "import_dialog_class",
+        "value": "None"
+      },
+      {
+        "name": "show_import_dialog",
+        "value": "True"
+      },
+      {
+        "name": "show_reimport_dialog",
+        "value": "False"
+      }
+    ],
+    "InterchangeSparseVolumeTexturePipeline": [
+      {
+        "name": "import_animated_sparse_volume_textures",
+        "value": "True"
+      },
+      {
+        "name": "import_sparse_volume_textures",
+        "value": "True"
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "names": [
+    "ImportAssetParameters"
+  ],
+  "props": {
+    "ImportAssetParameters": [
+      {
+        "name": "destination_name",
+        "value": ""
+      },
+      {
+        "name": "follow_redirectors",
+        "value": "False"
+      },
+      {
+        "name": "force_show_dialog",
+        "value": "False"
+      },
+      {
+        "name": "import_level",
+        "value": "None"
+      },
+      {
+        "name": "is_automated",
+        "value": "False"
+      },
+      {
+        "name": "on_asset_done",
+        "value": "<Delegate 'OnObjectImportDoneDynamic' (0x00000295F052D100) <Unbound>>"
+      },
+      {
+        "name": "on_assets_import_done",
+        "value": "<Delegate 'OnImportDoneDynamic' (0x00000295F052D138) <Unbound>>"
+      },
+      {
+        "name": "on_scene_import_done",
+        "value": "<Delegate 'OnImportDoneDynamic' (0x00000295F052D1A8) <Unbound>>"
+      },
+      {
+        "name": "on_scene_object_done",
+        "value": "<Delegate 'OnObjectImportDoneDynamic' (0x00000295F052D170) <Unbound>>"
+      },
+      {
+        "name": "override_pipelines",
+        "value": "[]"
+      },
+      {
+        "name": "reimport_asset",
+        "value": "None"
+      },
+      {
+        "name": "reimport_source_index",
+        "value": "-1"
+      },
+      {
+        "name": "replace_existing",
+        "value": "True"
+      }
+    ]
+  }
+}

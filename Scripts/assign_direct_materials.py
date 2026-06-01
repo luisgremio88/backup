@@ -1,0 +1,57 @@
+import json
+import unreal
+
+REPORT = r'C:\Projects\DW3Remake\Scripts\assign_direct_materials_report.json'
+report = {'mesh_assignments': [], 'skylight': None}
+
+m_mameo_body = unreal.EditorAssetLibrary.load_asset('/Game/DW3/Characters/Mameo/M_z008_body_BaseColor')
+m_mameo_face = unreal.EditorAssetLibrary.load_asset('/Game/DW3/Characters/Mameo/M_z008_face_BaseColor')
+m_kotemon = unreal.EditorAssetLibrary.load_asset('/Game/DW3/Digimon/Rookies/Kotemon/M_g139_body_BaseColor')
+mameo = unreal.EditorAssetLibrary.load_asset('/Game/DW3/Characters/Mameo/z008_with_animations')
+kotemon = unreal.EditorAssetLibrary.load_asset('/Game/DW3/Digimon/Rookies/Kotemon/g139_m')
+
+def assign_by_slot(mesh, assignments):
+    mats = list(mesh.get_editor_property('materials'))
+    for idx, slot in enumerate(mats):
+        slot_name = str(slot.get_editor_property('material_slot_name'))
+        if slot_name in assignments:
+            old = slot.get_editor_property('material_interface')
+            slot.set_editor_property('material_interface', assignments[slot_name])
+            report['mesh_assignments'].append({
+                'mesh': mesh.get_path_name(),
+                'slot': slot_name,
+                'index': idx,
+                'old': old.get_path_name() if old else None,
+                'new': assignments[slot_name].get_path_name()
+            })
+    mesh.set_editor_property('materials', mats)
+    unreal.EditorAssetLibrary.save_loaded_asset(mesh)
+
+assign_by_slot(mameo, {
+    'z008_body': m_mameo_body,
+    'face_eyes': m_mameo_face,
+    'face_mouth': m_mameo_face,
+})
+assign_by_slot(kotemon, {
+    'body_0_b': m_kotemon,
+    'body_0_b_LOD2': m_kotemon,
+})
+
+level_subsystem = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
+level_subsystem.load_level('/Game/DW3/Maps/DW3_CharacterTest')
+actor_subsystem = unreal.get_editor_subsystem(unreal.EditorActorSubsystem)
+skylight = None
+for actor in actor_subsystem.get_all_level_actors():
+    if actor.get_actor_label() == 'SkyLight_Test' or actor.get_class().get_name() == 'SkyLight':
+        skylight = actor
+        break
+if skylight is None:
+    skylight = unreal.EditorLevelLibrary.spawn_actor_from_class(unreal.SkyLight, unreal.Vector(0,0,300), unreal.Rotator(0,0,0))
+skylight.set_actor_label('SkyLight_Test')
+comp = skylight.get_component_by_class(unreal.SkyLightComponent)
+if comp:
+    comp.set_editor_property('intensity', 1.0)
+report['skylight'] = {'label': skylight.get_actor_label(), 'intensity': comp.get_editor_property('intensity') if comp else None}
+unreal.EditorLoadingAndSavingUtils.save_current_level()
+with open(REPORT, 'w') as f:
+    json.dump(report, f, indent=2)

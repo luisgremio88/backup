@@ -1,0 +1,32 @@
+[
+  {
+    "name": "body_0_b",
+    "class": "MaterialInstanceConstant",
+    "package": "/Game/DW3/_ScaleTest/KotemonScaledFile/body_0_b"
+  },
+  {
+    "name": "body_0_b_LOD2",
+    "class": "MaterialInstanceConstant",
+    "package": "/Game/DW3/_ScaleTest/KotemonScaledFile/body_0_b_LOD2"
+  },
+  {
+    "name": "g139_m_scale100",
+    "class": "SkeletalMesh",
+    "package": "/Game/DW3/_ScaleTest/KotemonScaledFile/g139_m_scale100",
+    "size_uu": {
+      "x": 18248.58837890625,
+      "y": 11897.114990234375,
+      "z": 18261.564453125
+    }
+  },
+  {
+    "name": "g139_m_scale100_Skeleton",
+    "class": "Skeleton",
+    "package": "/Game/DW3/_ScaleTest/KotemonScaledFile/g139_m_scale100_Skeleton"
+  },
+  {
+    "name": "longshoushou_base",
+    "class": "Texture2D",
+    "package": "/Game/DW3/_ScaleTest/KotemonScaledFile/longshoushou_base"
+  }
+]

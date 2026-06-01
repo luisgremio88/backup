@@ -1,0 +1,28 @@
+{
+  "materials": [
+    {
+      "path": "/Game/DW3/Materials/M_CelShading.M_CelShading",
+      "created": true,
+      "logic": "Floor(TextureRGB * 3) / 3 -> BaseColor; Roughness=0; Metallic=0"
+    },
+    {
+      "path": "/Game/DW3/Materials/M_Outline.M_Outline",
+      "created": true,
+      "logic": "Unlit black; TwoSided; VertexNormalWS * 2 -> WPO"
+    }
+  ],
+  "kotemon_slots": [
+    {
+      "index": 0,
+      "slot": "body_0_b",
+      "old": "/Game/DW3/Digimon/Rookies/Kotemon/M_g139_body_BaseColor.M_g139_body_BaseColor",
+      "new": "/Game/DW3/Materials/M_CelShading.M_CelShading"
+    },
+    {
+      "index": 1,
+      "slot": "body_0_b_LOD2",
+      "old": "/Game/DW3/Digimon/Rookies/Kotemon/M_g139_body_BaseColor.M_g139_body_BaseColor",
+      "new": "/Game/DW3/Materials/M_Outline.M_Outline"
+    }
+  ]
+}

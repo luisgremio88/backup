@@ -1,0 +1,29 @@
+{
+  "classes": [
+    "MaterialExpressionAppend3Vector",
+    "MaterialExpressionAppend4Vector",
+    "MaterialExpressionAppendVector",
+    "MaterialExpressionAtmosphericLightVector",
+    "MaterialExpressionCameraPositionWS",
+    "MaterialExpressionCameraVectorWS",
+    "MaterialExpressionClamp",
+    "MaterialExpressionConstant2Vector",
+    "MaterialExpressionConstant3Vector",
+    "MaterialExpressionConstant4Vector",
+    "MaterialExpressionDotProduct",
+    "MaterialExpressionDoubleVectorParameter",
+    "MaterialExpressionInverseLinearInterpolate",
+    "MaterialExpressionLightVector",
+    "MaterialExpressionLinearInterpolate",
+    "MaterialExpressionMapARPassthroughCameraUV",
+    "MaterialExpressionMaterialXAppend3Vector",
+    "MaterialExpressionMaterialXAppend4Vector",
+    "MaterialExpressionMotionVectorWorldOffsetOutput",
+    "MaterialExpressionPerInstanceCustomData3Vector",
+    "MaterialExpressionReflectionVectorWS",
+    "MaterialExpressionSamplePhysicsVectorField",
+    "MaterialExpressionSaturate",
+    "MaterialExpressionVectorNoise",
+    "MaterialExpressionVectorParameter"
+  ]
+}

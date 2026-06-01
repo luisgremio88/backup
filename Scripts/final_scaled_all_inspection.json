@@ -1,0 +1,122 @@
+[
+  {
+    "label": "Kotemon",
+    "path": "/Game/DW3/Digimon/Rookies/Kotemon",
+    "skeletal_meshes": [
+      {
+        "name": "g139_m",
+        "package": "/Game/DW3/Digimon/Rookies/Kotemon/g139_m",
+        "size_uu": {
+          "x": 164.86692810058594,
+          "y": 107.48452186584473,
+          "z": 164.98415756225586
+        }
+      }
+    ]
+  },
+  {
+    "label": "Monmon",
+    "path": "/Game/DW3/Digimon/Rookies/Monmon",
+    "skeletal_meshes": [
+      {
+        "name": "1780006101_skin_prefab",
+        "package": "/Game/DW3/Digimon/Rookies/Monmon/1780006101_skin_prefab",
+        "size_uu": {
+          "x": 203.76735305786133,
+          "y": 134.27765655517578,
+          "z": 150.0594503879547
+        }
+      }
+    ]
+  },
+  {
+    "label": "Patamon",
+    "path": "/Game/DW3/Digimon/Rookies/Patamon",
+    "skeletal_meshes": [
+      {
+        "name": "chr096_With_Animations",
+        "package": "/Game/DW3/Digimon/Rookies/Patamon/chr096_With_Animations",
+        "size_uu": {
+          "x": 88.38678741455078,
+          "y": 61.227922439575195,
+          "z": 102.98909630160779
+        }
+      }
+    ]
+  },
+  {
+    "label": "Agumon",
+    "path": "/Game/DW3/Digimon/Rookies/Agumon",
+    "skeletal_meshes": [
+      {
+        "name": "chr050_With_Animations",
+        "package": "/Game/DW3/Digimon/Rookies/Agumon/chr050_With_Animations",
+        "size_uu": {
+          "x": 161.0694580078125,
+          "y": 76.9192008972168,
+          "z": 120.06061589717865
+        }
+      }
+    ]
+  },
+  {
+    "label": "Guilmon",
+    "path": "/Game/DW3/Digimon/Rookies/Guilmon",
+    "skeletal_meshes": [
+      {
+        "name": "g140_b",
+        "package": "/Game/DW3/Digimon/Rookies/Guilmon/g140_b",
+        "size_uu": {
+          "x": 138.06391143798828,
+          "y": 111.32806205749512,
+          "z": 106.89894559979439
+        }
+      }
+    ]
+  },
+  {
+    "label": "Renamon",
+    "path": "/Game/DW3/Digimon/Rookies/Renamon",
+    "skeletal_meshes": [
+      {
+        "name": "chr391_with_animations",
+        "package": "/Game/DW3/Digimon/Rookies/Renamon/chr391_with_animations",
+        "size_uu": {
+          "x": 152.06150817871094,
+          "y": 124.1378173828125,
+          "z": 150.0505726635456
+        }
+      }
+    ]
+  },
+  {
+    "label": "Mameo",
+    "path": "/Game/DW3/Characters/Mameo",
+    "skeletal_meshes": [
+      {
+        "name": "z008_with_animations",
+        "package": "/Game/DW3/Characters/Mameo/z008_with_animations",
+        "size_uu": {
+          "x": 170.19351196289062,
+          "y": 33.48141670227051,
+          "z": 179.95213413238525
+        }
+      }
+    ]
+  },
+  {
+    "label": "Satoru",
+    "path": "/Game/DW3/Characters/Satoru",
+    "skeletal_meshes": [
+      {
+        "name": "a4001_m_more_anims",
+        "package": "/Game/DW3/Characters/Satoru/a4001_m_more_anims",
+        "size_uu": {
+          "x": 153.63387298583984,
+          "y": 40.79519844055176,
+          "z": 180.0050584077835
+        }
+      }
+    ]
+  }
+]

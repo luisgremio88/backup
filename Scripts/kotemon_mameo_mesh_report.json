@@ -1,0 +1,314 @@
+[
+  {
+    "label": "Kotemon",
+    "path": "/Game/DW3/Digimon/Rookies/Kotemon/g139_m.g139_m",
+    "status": "loaded",
+    "class": "SkeletalMesh",
+    "lod_count": null,
+    "materials": [
+      {
+        "slot": 0,
+        "material": "/Game/DW3/Digimon/Rookies/Kotemon/body_0_b.body_0_b",
+        "class": "MaterialInstanceConstant",
+        "texture_parameters": [
+          {
+            "parameter": "NormalMap",
+            "texture": "/Engine/EngineMaterials/DefaultNormal.DefaultNormal"
+          },
+          {
+            "parameter": "DiffuseColorMap",
+            "texture": "/Game/DW3/Digimon/Rookies/Kotemon/longshoushou_base.longshoushou_base"
+          },
+          {
+            "parameter": "AmbientColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "SpecularColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "ShininessMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "EmissiveColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "OpacityMaskMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "OpacityMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "AmbientOcclusionMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          }
+        ]
+      },
+      {
+        "slot": 1,
+        "material": "/Game/DW3/Digimon/Rookies/Kotemon/body_0_b_LOD2.body_0_b_LOD2",
+        "class": "MaterialInstanceConstant",
+        "texture_parameters": [
+          {
+            "parameter": "NormalMap",
+            "texture": "/Engine/EngineMaterials/DefaultNormal.DefaultNormal"
+          },
+          {
+            "parameter": "DiffuseColorMap",
+            "texture": "/Game/DW3/Digimon/Rookies/Kotemon/longshoushou_base.longshoushou_base"
+          },
+          {
+            "parameter": "AmbientColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "SpecularColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "ShininessMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "EmissiveColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "OpacityMaskMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "OpacityMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "AmbientOcclusionMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          }
+        ]
+      }
+    ],
+    "bounds": {
+      "origin": {
+        "x": -0.22988152503967285,
+        "y": -0.23281529545783997,
+        "z": 0.8829808123409748
+      },
+      "box_extent": {
+        "x": 0.7449139356613159,
+        "y": 0.711736410856247,
+        "z": 0.9686579816043377
+      },
+      "approx_size_uu": {
+        "x": 1.4898278713226318,
+        "y": 1.423472821712494,
+        "z": 1.9373159632086754
+      },
+      "sphere_radius": 1.4141300419009395
+    }
+  },
+  {
+    "label": "Mameo",
+    "path": "/Game/DW3/Characters/Mameo/z008_with_animations.z008_with_animations",
+    "status": "loaded",
+    "class": "SkeletalMesh",
+    "lod_count": null,
+    "materials": [
+      {
+        "slot": 0,
+        "material": "/Game/DW3/Characters/Mameo/egg141.egg141",
+        "class": "MaterialInstanceConstant",
+        "texture_parameters": [
+          {
+            "parameter": "NormalMap",
+            "texture": "/Engine/EngineMaterials/DefaultNormal.DefaultNormal"
+          },
+          {
+            "parameter": "DiffuseColorMap",
+            "texture": "/Game/DW3/Characters/Mameo/egg14.egg14"
+          },
+          {
+            "parameter": "AmbientColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "SpecularColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "ShininessMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "EmissiveColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "OpacityMaskMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "OpacityMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "AmbientOcclusionMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          }
+        ]
+      },
+      {
+        "slot": 1,
+        "material": "/Game/DW3/Characters/Mameo/z008_body.z008_body",
+        "class": "MaterialInstanceConstant",
+        "texture_parameters": [
+          {
+            "parameter": "NormalMap",
+            "texture": "/Engine/EngineMaterials/DefaultNormal.DefaultNormal"
+          },
+          {
+            "parameter": "DiffuseColorMap",
+            "texture": "/Game/DW3/Characters/Mameo/z008_c00.z008_c00"
+          },
+          {
+            "parameter": "AmbientColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "SpecularColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "ShininessMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "EmissiveColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "OpacityMaskMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "OpacityMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "AmbientOcclusionMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          }
+        ]
+      },
+      {
+        "slot": 2,
+        "material": "/Game/DW3/Characters/Mameo/face_eyes.face_eyes",
+        "class": "MaterialInstanceConstant",
+        "texture_parameters": [
+          {
+            "parameter": "NormalMap",
+            "texture": "/Engine/EngineMaterials/DefaultNormal.DefaultNormal"
+          },
+          {
+            "parameter": "DiffuseColorMap",
+            "texture": "/Game/DW3/Characters/Mameo/z008_f00.z008_f00"
+          },
+          {
+            "parameter": "AmbientColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "SpecularColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "ShininessMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "EmissiveColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "OpacityMaskMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "OpacityMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "AmbientOcclusionMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          }
+        ]
+      },
+      {
+        "slot": 3,
+        "material": "/Game/DW3/Characters/Mameo/face_mouth.face_mouth",
+        "class": "MaterialInstanceConstant",
+        "texture_parameters": [
+          {
+            "parameter": "NormalMap",
+            "texture": "/Engine/EngineMaterials/DefaultNormal.DefaultNormal"
+          },
+          {
+            "parameter": "DiffuseColorMap",
+            "texture": "/Game/DW3/Characters/Mameo/z008_f00.z008_f00"
+          },
+          {
+            "parameter": "AmbientColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "SpecularColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "ShininessMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "EmissiveColorMap",
+            "texture": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+          },
+          {
+            "parameter": "OpacityMaskMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "OpacityMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          },
+          {
+            "parameter": "AmbientOcclusionMap",
+            "texture": "/Engine/EngineMaterials/BaseFlattenLinearColor.BaseFlattenLinearColor"
+          }
+        ]
+      }
+    ],
+    "bounds": {
+      "origin": {
+        "x": 0.0,
+        "y": 0.05786024034023285,
+        "z": 0.893151581287384
+      },
+      "box_extent": {
+        "x": 0.9610229730606079,
+        "y": 0.18905773758888245,
+        "z": 1.0161264538764954
+      },
+      "approx_size_uu": {
+        "x": 1.9220459461212158,
+        "y": 0.3781154751777649,
+        "z": 2.0322529077529907
+      },
+      "sphere_radius": 1.4113188701211707
+    }
+  }
+]
